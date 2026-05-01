@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本 — Voyage Japon Mai 2025</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Noto+Serif+JP:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rouge: #C0392B;
+  --or: #C9A84C;
+  --or-light: #e8c96a;
+  --encre: #1a1412;
+  --creme: #f5f0e8;
+  --creme-dark: #ede6d6;
+  --creme-darker: #ddd0b8;
+  --brun: #5c4033;
+  --brun-light: #7a5e4e;
+  --gris: #8a8078;
+  --blanc: #fdfaf4;
+  --vert: #4a7c59;
+  --bleu: #3a6fa8;
+  --ombre: rgba(26,20,18,0.07);
+  --ombre-forte: rgba(26,20,18,0.15);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'DM Sans',sans-serif; background:var(--creme); color:var(--encre); line-height:1.6; overflow-x:hidden; }
+body::before { content:''; position:fixed; inset:0; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events:none; z-index:0; }
+
+/* HERO */
+.hero { position:relative; min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--encre); overflow:hidden; z-index:1; }
+.hero-bg { position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 50% 110%, rgba(192,57,43,0.28) 0%,transparent 70%), radial-gradient(ellipse 50% 35% at 80% 15%, rgba(201,168,76,0.1) 0%,transparent 60%), linear-gradient(180deg,#1a1412 0%,#2c1810 60%,#1a0e0a 100%); }
+.hero-sun { position:absolute; bottom:32%; left:50%; transform:translateX(-50%); width:240px; height:120px; background:radial-gradient(circle at 50% 100%,var(--rouge) 0%,rgba(192,57,43,0.35) 65%,transparent 100%); border-radius:120px 120px 0 0; opacity:0.55; }
+.hero svg.fuji { position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:min(720px,100vw); }
+.hero-content { position:relative; z-index:2; text-align:center; padding:2rem; }
+.hero-kanji { font-family:'Noto Serif JP',serif; font-size:clamp(5rem,15vw,11rem); font-weight:700; color:var(--creme); letter-spacing:-0.02em; line-height:1; text-shadow:0 0 80px rgba(201,168,76,0.25); animation:fid 1.2s ease both; }
+.hero-subtitle { font-family:'Shippori Mincho',serif; font-size:clamp(0.8rem,2vw,1rem); color:var(--or); letter-spacing:0.38em; text-transform:uppercase; margin-top:0.8rem; animation:fid 1.2s 0.2s ease both; }
+.hero-dates { font-size:clamp(0.75rem,1.8vw,0.95rem); color:rgba(245,240,232,0.5); letter-spacing:0.2em; margin-top:0.4rem; animation:fid 1.2s 0.4s ease both; }
+.hero-div { width:50px; height:1px; background:var(--or); margin:1.6rem auto; animation:fid 1.2s 0.5s ease both; }
+.hero-scroll { position:absolute; bottom:1.8rem; left:50%; transform:translateX(-50%); z-index:2; display:flex; flex-direction:column; align-items:center; gap:0.3rem; color:rgba(245,240,232,0.35); font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; animation:fadeIn 2s 1.5s ease both; }
+.scroll-line { width:1px; height:38px; background:linear-gradient(to bottom,transparent,var(--or)); animation:sl 2s infinite; }
+@keyframes fid { from{opacity:0;transform:translateY(-18px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes sl { 0%{transform:scaleY(0);transform-origin:top} 50%{transform:scaleY(1);transform-origin:top} 51%{transform:scaleY(1);transform-origin:bottom} 100%{transform:scaleY(0);transform-origin:bottom} }
+
+/* PRÉ-VOYAGE */
+.pre-voyage { background:var(--encre); color:var(--creme); padding:3.5rem 1.5rem; position:relative; z-index:1; }
+.pre-voyage-inner { max-width:920px; margin:0 auto; }
+.section-label { font-size:0.7rem; letter-spacing:0.38em; text-transform:uppercase; color:var(--or); margin-bottom:0.7rem; font-weight:500; }
+.pre-voyage h2 { font-family:'Shippori Mincho',serif; font-size:clamp(1.4rem,4vw,2rem); font-weight:700; color:var(--creme); margin-bottom:1.8rem; }
+.alert-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:0.9rem; }
+.alert-card { background:rgba(245,240,232,0.055); border:1px solid rgba(201,168,76,0.2); border-left:3px solid var(--rouge); border-radius:4px; padding:1.1rem 1.3rem; }
+.alert-card.or { border-left-color:var(--or); }
+.alert-card.vert { border-left-color:var(--vert); }
+.alert-card h4 { font-family:'Shippori Mincho',serif; font-size:0.92rem; color:var(--or-light); margin-bottom:0.5rem; }
+.alert-card p,.alert-card li { font-size:0.8rem; color:rgba(245,240,232,0.7); line-height:1.55; }
+.alert-card ul { padding-left:1rem; }
+.alert-card li { margin-bottom:0.18rem; }
+.alert-card a { color:var(--or-light); text-decoration:underline; text-decoration-color:rgba(201,168,76,0.4); }
+.alert-card a:hover { color:#fff; }
+
+/* NAV */
+.nav-sticky { position:sticky; top:0; z-index:100; background:rgba(245,240,232,0.97); backdrop-filter:blur(12px); border-bottom:1px solid var(--creme-darker); box-shadow:0 2px 10px var(--ombre); }
+.nav-inner { max-width:1100px; margin:0 auto; display:flex; align-items:center; overflow-x:auto; scrollbar-width:none; padding:0 0.8rem; }
+.nav-inner::-webkit-scrollbar { display:none; }
+.nav-logo { font-family:'Noto Serif JP',serif; font-size:1.05rem; font-weight:700; color:var(--rouge); padding:0.85rem 1rem; flex-shrink:0; border-right:1px solid var(--creme-darker); margin-right:0.4rem; text-decoration:none; }
+.nav-tab { flex-shrink:0; padding:0.85rem 0.9rem; font-size:0.75rem; font-weight:500; letter-spacing:0.06em; color:var(--brun-light); text-decoration:none; border-bottom:2px solid transparent; transition:all 0.2s; white-space:nowrap; cursor:pointer; }
+.nav-tab:hover,.nav-tab.active { color:var(--rouge); border-bottom-color:var(--rouge); }
+
+/* MAIN */
+.main { max-width:980px; margin:0 auto; padding:2.5rem 1.2rem 5rem; position:relative; z-index:1; }
+
+/* CITY SECTION */
+.city-section { margin-bottom:3.5rem; scroll-margin-top:58px; }
+.city-header { display:flex; align-items:flex-end; gap:1.2rem; margin-bottom:1.3rem; padding-bottom:0.9rem; border-bottom:1px solid var(--creme-darker); }
+.city-kanji { font-family:'Noto Serif JP',serif; font-size:2.8rem; font-weight:700; color:var(--rouge); line-height:1; opacity:0.13; flex-shrink:0; }
+.city-info h2 { font-family:'Shippori Mincho',serif; font-size:clamp(1.3rem,4vw,1.9rem); font-weight:700; color:var(--encre); line-height:1.1; }
+.city-meta { display:flex; gap:0.6rem; margin-top:0.4rem; flex-wrap:wrap; }
+.city-badge { font-size:0.69rem; letter-spacing:0.1em; text-transform:uppercase; padding:0.18rem 0.6rem; border-radius:20px; font-weight:500; }
+.badge-dates { background:var(--encre); color:var(--or); }
+.badge-hotel { background:var(--creme-dark); color:var(--brun); }
+.badge-transport { background:rgba(192,57,43,0.1); color:var(--rouge); }
+
+/* HOTEL ADDRESS BOX */
+.hotel-address { display:flex; align-items:flex-start; gap:0.8rem; background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.25); border-radius:4px; padding:0.75rem 1rem; margin-bottom:1rem; font-size:0.8rem; }
+.hotel-address .ha-icon { font-size:1.1rem; flex-shrink:0; margin-top:0.05rem; }
+.hotel-address .ha-text { color:var(--brun); line-height:1.5; }
+.hotel-address strong { color:var(--encre); display:block; font-size:0.83rem; margin-bottom:0.1rem; }
+.hotel-address a { color:var(--rouge); text-decoration:none; font-size:0.75rem; }
+.hotel-address a:hover { text-decoration:underline; }
+
+/* DAY CARDS */
+.day-card { background:var(--blanc); border:1px solid var(--creme-darker); border-radius:6px; margin-bottom:0.7rem; overflow:hidden; box-shadow:0 1px 4px var(--ombre); transition:box-shadow 0.2s; }
+.day-card:hover { box-shadow:0 3px 14px var(--ombre-forte); }
+.day-header { display:flex; align-items:center; gap:0.9rem; padding:0.95rem 1.3rem; cursor:pointer; user-select:none; transition:background 0.15s; }
+.day-header:hover { background:var(--creme); }
+.day-num { font-family:'Shippori Mincho',serif; font-size:1.55rem; font-weight:800; color:var(--rouge); min-width:2rem; line-height:1; }
+.day-title-block { flex:1; }
+.day-title { font-family:'Shippori Mincho',serif; font-size:0.97rem; font-weight:700; color:var(--encre); }
+.day-sub { font-size:0.73rem; color:var(--gris); margin-top:0.08rem; }
+.day-toggle { font-size:0.85rem; color:var(--or); transition:transform 0.3s; }
+.day-card.open .day-toggle { transform:rotate(180deg); }
+.day-body { display:none; padding:0 1.3rem 1.3rem; border-top:1px solid var(--creme-darker); }
+.day-card.open .day-body { display:block; }
+
+/* VISIT LIST */
+.visit-section { margin-top:1rem; }
+.visit-section h4 { font-family:'Shippori Mincho',serif; font-size:0.88rem; font-weight:700; color:var(--brun); text-transform:uppercase; letter-spacing:0.12em; margin-bottom:0.6rem; padding-top:0.8rem; border-top:1px solid var(--creme-darker); }
+.visit-section h4:first-child { border-top:none; padding-top:0.4rem; }
+.visit-list { list-style:none; padding:0; }
+.visit-list li { display:flex; gap:0.6rem; padding:0.4rem 0; border-bottom:1px solid rgba(221,208,184,0.5); font-size:0.81rem; color:var(--brun-light); line-height:1.5; }
+.visit-list li:last-child { border-bottom:none; }
+.visit-list .vl-time { font-size:0.68rem; font-weight:600; letter-spacing:0.08em; color:var(--gris); min-width:48px; text-transform:uppercase; padding-top:0.12rem; flex-shrink:0; text-align:right; }
+.visit-list .vl-dot { width:6px; height:6px; border-radius:50%; background:var(--or); flex-shrink:0; margin-top:0.45rem; }
+.visit-list .vl-content { flex:1; }
+.visit-list .vl-content strong { color:var(--encre); font-weight:600; }
+.visit-list .vl-content em { font-style:normal; font-size:0.74rem; color:var(--gris); display:block; margin-top:0.1rem; }
+.vl-tags { display:flex; flex-wrap:wrap; gap:0.3rem; margin-top:0.25rem; }
+
+/* TAGS */
+.tag { font-size:0.65rem; font-weight:500; letter-spacing:0.05em; padding:0.15rem 0.55rem; border-radius:20px; text-transform:uppercase; }
+.tag-matcha { background:rgba(74,124,89,0.1); color:var(--vert); }
+.tag-op { background:rgba(192,57,43,0.09); color:var(--rouge); }
+.tag-vintage { background:rgba(201,168,76,0.13); color:#8a6500; }
+.tag-onsen { background:rgba(70,130,180,0.1); color:var(--bleu); }
+.tag-nature { background:rgba(74,124,89,0.1); color:#3a6a40; }
+.tag-temple { background:rgba(138,96,74,0.1); color:#6b4a35; }
+.tag-warn { background:rgba(192,57,43,0.12); color:var(--rouge); font-weight:600; }
+.tag-book { background:var(--rouge); color:#fff; font-weight:600; }
+.tag-free { background:rgba(74,124,89,0.15); color:#2d5e3a; }
+.tag-unesco { background:rgba(201,168,76,0.18); color:#7a5800; }
+.tag-bus { background:rgba(70,130,180,0.1); color:var(--bleu); }
+
+/* BOXES */
+.transport-box { background:var(--creme-dark); border:1px solid var(--creme-darker); border-left:3px solid var(--or); border-radius:4px; padding:0.85rem 1.1rem; margin:0.75rem 0; font-size:0.8rem; }
+.transport-box .route { font-family:'Shippori Mincho',serif; font-size:0.92rem; font-weight:700; color:var(--rouge); margin-bottom:0.35rem; }
+.transport-box .detail-line { margin-bottom:0.22rem; color:var(--brun-light); line-height:1.5; }
+.transport-box strong { color:var(--encre); }
+.badge-jr { display:inline-block; font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase; background:var(--encre); color:var(--or); padding:0.12rem 0.45rem; border-radius:3px; margin-left:0.3rem; vertical-align:middle; }
+.badge-nonjr { display:inline-block; font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase; background:rgba(192,57,43,0.12); color:var(--rouge); padding:0.12rem 0.45rem; border-radius:3px; margin-left:0.3rem; vertical-align:middle; }
+
+.tip-box { background:rgba(201,168,76,0.07); border:1px solid rgba(201,168,76,0.28); border-radius:4px; padding:0.75rem 0.95rem; margin:0.75rem 0; font-size:0.8rem; color:var(--brun); line-height:1.55; }
+.tip-box strong { color:var(--encre); }
+.tip-box a { color:var(--rouge); }
+
+.warn-box { background:rgba(192,57,43,0.06); border:1px solid rgba(192,57,43,0.22); border-left:3px solid var(--rouge); border-radius:4px; padding:0.75rem 0.95rem; margin:0.75rem 0; font-size:0.8rem; color:var(--brun); line-height:1.55; }
+.warn-box strong { color:var(--rouge); }
+.warn-box a { color:var(--rouge); font-weight:600; }
+
+/* BUS GUIDE SPÉCIAL */
+.bus-guide { background:var(--encre); border-radius:6px; padding:1.3rem 1.5rem; margin:1rem 0; color:var(--creme); }
+.bus-guide h4 { font-family:'Shippori Mincho',serif; font-size:0.95rem; font-weight:700; color:var(--or-light); margin-bottom:0.9rem; }
+.bus-table { width:100%; border-collapse:collapse; font-size:0.76rem; }
+.bus-table th { text-align:left; color:var(--or); font-weight:600; font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; padding:0.4rem 0.6rem; border-bottom:1px solid rgba(201,168,76,0.2); }
+.bus-table td { padding:0.5rem 0.6rem; border-bottom:1px solid rgba(245,240,232,0.07); color:rgba(245,240,232,0.8); vertical-align:top; line-height:1.4; }
+.bus-table tr:last-child td { border-bottom:none; }
+.bus-table a { color:var(--or-light); }
+.res-oui { color:#6fcf9a; font-weight:600; font-size:0.72rem; }
+.res-non { color:rgba(245,240,232,0.45); font-size:0.72rem; }
+
+/* RÉSERVATION LINK */
+.resa-box { display:flex; align-items:center; gap:0.6rem; background:rgba(192,57,43,0.07); border:1px solid rgba(192,57,43,0.2); border-radius:4px; padding:0.6rem 0.9rem; margin:0.5rem 0; font-size:0.79rem; }
+.resa-box .resa-icon { font-size:1rem; flex-shrink:0; }
+.resa-box .resa-text { flex:1; color:var(--brun); line-height:1.45; }
+.resa-box .resa-text strong { color:var(--encre); display:block; margin-bottom:0.08rem; }
+.resa-box a { color:var(--rouge); font-weight:600; text-decoration:none; }
+.resa-box a:hover { text-decoration:underline; }
+.resa-box.green { background:rgba(74,124,89,0.07); border-color:rgba(74,124,89,0.2); }
+.resa-box.green a { color:var(--vert); }
+
+/* OVERVIEW TABLE */
+.overview-table { width:100%; border-collapse:collapse; font-size:0.78rem; margin:1rem 0; }
+.overview-table th { background:var(--encre); color:var(--or); font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; padding:0.55rem 0.8rem; text-align:left; }
+.overview-table td { padding:0.55rem 0.8rem; border-bottom:1px solid var(--creme-darker); color:var(--brun-light); vertical-align:top; line-height:1.45; }
+.overview-table tr:last-child td { border-bottom:none; }
+.overview-table td strong { color:var(--encre); }
+.overview-table td a { color:var(--rouge); font-size:0.72rem; }
+.overview-table tr:hover td { background:var(--creme-dark); }
+
+/* PRATIQUE */
+.pratique-section { scroll-margin-top:58px; margin-bottom:3.5rem; }
+.pratique-section h2 { font-family:'Shippori Mincho',serif; font-size:clamp(1.3rem,4vw,1.9rem); font-weight:700; color:var(--encre); margin-bottom:1.3rem; padding-bottom:0.9rem; border-bottom:1px solid var(--creme-darker); }
+.pratique-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1rem; }
+.pratique-card { background:var(--blanc); border:1px solid var(--creme-darker); border-radius:6px; padding:1.2rem; box-shadow:0 1px 4px var(--ombre); }
+.pratique-card h3 { font-family:'Shippori Mincho',serif; font-size:0.97rem; font-weight:700; color:var(--encre); margin-bottom:0.75rem; }
+.pratique-card ul { padding-left:0; list-style:none; }
+.pratique-card li { font-size:0.79rem; color:var(--brun-light); line-height:1.5; margin-bottom:0.32rem; padding-left:1rem; position:relative; }
+.pratique-card li::before { content:'—'; color:var(--or); position:absolute; left:0; font-size:0.68rem; top:0.1rem; }
+.pratique-card strong { color:var(--encre); font-weight:600; }
+.pratique-card a { color:var(--rouge); }
+
+/* TRANSPORT OVERVIEW */
+.transport-overview { scroll-margin-top:58px; margin-bottom:3.5rem; }
+.transport-overview h2 { font-family:'Shippori Mincho',serif; font-size:clamp(1.3rem,4vw,1.9rem); font-weight:700; color:var(--encre); margin-bottom:1.3rem; padding-bottom:0.9rem; border-bottom:1px solid var(--creme-darker); }
+.tl-list { display:grid; gap:0.6rem; }
+.tl-item { display:grid; grid-template-columns:1fr auto; align-items:center; gap:0.8rem; background:var(--blanc); border:1px solid var(--creme-darker); border-radius:4px; padding:0.85rem 1.1rem; box-shadow:0 1px 3px var(--ombre); }
+.tl-route { font-family:'Shippori Mincho',serif; font-size:0.9rem; font-weight:700; color:var(--encre); }
+.tl-detail { font-size:0.75rem; color:var(--gris); margin-top:0.12rem; }
+.tl-badges { display:flex; gap:0.35rem; flex-wrap:wrap; justify-content:flex-end; }
+.tl-badge { font-size:0.62rem; letter-spacing:0.07em; text-transform:uppercase; padding:0.18rem 0.55rem; border-radius:3px; font-weight:600; white-space:nowrap; }
+.tb-jr { background:var(--encre); color:var(--or); }
+.tb-notjr { background:rgba(192,57,43,0.1); color:var(--rouge); }
+.tb-car { background:rgba(74,124,89,0.1); color:var(--vert); }
+.tb-bus { background:rgba(70,130,180,0.1); color:var(--bleu); }
+
+footer { background:var(--encre); color:rgba(245,240,232,0.4); text-align:center; padding:2.5rem 1rem; font-size:0.76rem; position:relative; z-index:1; }
+footer .fk { font-family:'Noto Serif JP',serif; font-size:1.4rem; color:rgba(201,168,76,0.35); margin-bottom:0.4rem; }
+
+@media(max-width:600px){
+  .city-header{flex-direction:column;align-items:flex-start;gap:0.4rem}
+  .city-kanji{font-size:2rem}
+  .tl-item{grid-template-columns:1fr}
+  .tl-badges{justify-content:flex-start}
+  .bus-table{display:block;overflow-x:auto}
+  .overview-table{display:block;overflow-x:auto}
+}
+
+/* ===== TRANSPORT CARDS DÉPLIABLES ===== */
+.tl-list { display:grid; gap:0.55rem; }
+
+.tl-card { background:var(--blanc); border:1px solid var(--creme-darker); border-radius:6px; overflow:hidden; box-shadow:0 1px 4px var(--ombre); transition:box-shadow 0.2s; }
+.tl-card:hover { box-shadow:0 3px 12px var(--ombre-forte); }
+
+.tl-header { display:flex; align-items:center; gap:0.9rem; padding:0.85rem 1.1rem; cursor:pointer; user-select:none; transition:background 0.15s; }
+.tl-header:hover { background:var(--creme); }
+
+.tl-icon { font-size:1.3rem; flex-shrink:0; width:2rem; text-align:center; }
+
+.tl-main { flex:1; min-width:0; }
+.tl-route { font-family:'Shippori Mincho',serif; font-size:0.93rem; font-weight:700; color:var(--encre); }
+.tl-summary { font-size:0.74rem; color:var(--gris); margin-top:0.08rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+.tl-right { display:flex; align-items:center; gap:0.5rem; flex-shrink:0; }
+.tl-badges { display:flex; gap:0.3rem; flex-wrap:wrap; justify-content:flex-end; }
+.tl-toggle { font-size:0.8rem; color:var(--or); transition:transform 0.3s; flex-shrink:0; }
+.tl-card.open .tl-toggle { transform:rotate(180deg); }
+
+.tl-body { display:none; border-top:1px solid var(--creme-darker); padding:1rem 1.2rem; }
+.tl-card.open .tl-body { display:block; }
+
+.tl-section-title { font-size:0.68rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--gris); margin:0.8rem 0 0.4rem; }
+.tl-section-title:first-child { margin-top:0; }
+
+.tl-rows { display:grid; gap:0.3rem; }
+.tl-row { display:flex; gap:0.6rem; font-size:0.8rem; color:var(--brun-light); line-height:1.5; align-items:flex-start; }
+.tl-row .tl-label { font-size:0.68rem; font-weight:600; letter-spacing:0.06em; color:var(--gris); min-width:72px; flex-shrink:0; text-transform:uppercase; padding-top:0.1rem; }
+.tl-row .tl-val { flex:1; }
+.tl-row .tl-val strong { color:var(--encre); font-weight:600; }
+.tl-row .tl-val a { color:var(--rouge); font-weight:600; text-decoration:none; font-size:0.78rem; }
+.tl-row .tl-val a:hover { text-decoration:underline; }
+
+.tl-resa-links { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.7rem; }
+.tl-resa-link { display:inline-flex; align-items:center; gap:0.35rem; background:var(--rouge); color:#fff; font-size:0.73rem; font-weight:600; padding:0.35rem 0.8rem; border-radius:4px; text-decoration:none; transition:opacity 0.15s; }
+.tl-resa-link:hover { opacity:0.85; }
+.tl-resa-link.secondary { background:var(--encre); }
+.tl-resa-link.tertiary { background:var(--vert); }
+
+.tl-noresa { display:inline-flex; align-items:center; gap:0.35rem; background:rgba(74,124,89,0.12); color:var(--vert); font-size:0.73rem; font-weight:600; padding:0.35rem 0.8rem; border-radius:4px; }
+
+.tl-warn { background:rgba(192,57,43,0.07); border-left:3px solid var(--rouge); border-radius:3px; padding:0.5rem 0.7rem; font-size:0.78rem; color:var(--brun); margin-top:0.6rem; line-height:1.5; }
+.tl-warn strong { color:var(--rouge); }
+
+.tl-tip { background:rgba(201,168,76,0.08); border-left:3px solid var(--or); border-radius:3px; padding:0.5rem 0.7rem; font-size:0.78rem; color:var(--brun); margin-top:0.6rem; line-height:1.5; }
+
+@media(max-width:600px){
+  .tl-summary { white-space:normal; }
+  .tl-badges { display:none; }
+}
+
+
+/* ===== BAGAGES SECTION ===== */
+.bagages-section { scroll-margin-top:58px; margin-bottom:4rem; }
+.bagages-section h2 { font-family:'Shippori Mincho',serif; font-size:clamp(1.3rem,4vw,1.9rem); font-weight:700; color:var(--encre); margin-bottom:0.4rem; padding-bottom:0.9rem; border-bottom:1px solid var(--creme-darker); }
+
+.bagages-intro { font-size:0.82rem; color:var(--brun-light); margin-bottom:1.5rem; line-height:1.6; }
+
+.bagages-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; }
+@media(max-width:640px){ .bagages-grid { grid-template-columns:1fr; } }
+
+.bagage-col { background:var(--blanc); border:1px solid var(--creme-darker); border-radius:6px; overflow:hidden; box-shadow:0 1px 4px var(--ombre); }
+.bagage-col-header { display:flex; align-items:center; gap:0.7rem; padding:0.9rem 1.2rem; border-bottom:1px solid var(--creme-darker); }
+.bagage-col-header .bc-icon { font-size:1.4rem; }
+.bagage-col-header h3 { font-family:'Shippori Mincho',serif; font-size:1rem; font-weight:700; color:var(--encre); }
+.bagage-col-header .bc-sub { font-size:0.72rem; color:var(--gris); margin-top:0.1rem; }
+
+.bagage-cat { padding:0.6rem 1.2rem 0; }
+.bagage-cat h4 { font-size:0.68rem; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:var(--or); margin-bottom:0.4rem; margin-top:0.6rem; }
+.bagage-cat:first-child h4 { margin-top:0.2rem; }
+
+.check-list { list-style:none; padding:0; }
+.check-item { display:flex; align-items:flex-start; gap:0.6rem; padding:0.28rem 0; border-bottom:1px solid rgba(221,208,184,0.4); font-size:0.8rem; color:var(--brun-light); cursor:pointer; user-select:none; transition:background 0.1s; border-radius:3px; }
+.check-item:last-child { border-bottom:none; }
+.check-item:hover { background:var(--creme); }
+.check-item input[type=checkbox] { display:none; }
+.check-box { width:16px; height:16px; border:1.5px solid var(--creme-darker); border-radius:3px; flex-shrink:0; margin-top:0.1rem; display:flex; align-items:center; justify-content:center; transition:all 0.15s; }
+.check-item.checked .check-box { background:var(--vert); border-color:var(--vert); }
+.check-item.checked .check-box::after { content:'✓'; color:#fff; font-size:0.65rem; font-weight:700; }
+.check-item.checked .check-label { text-decoration:line-through; color:var(--gris); }
+.check-label { flex:1; line-height:1.4; }
+.check-label strong { color:var(--encre); font-weight:600; }
+.check-label em { font-style:normal; font-size:0.72rem; color:var(--gris); display:block; }
+.check-tag { font-size:0.62rem; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; padding:0.1rem 0.45rem; border-radius:20px; flex-shrink:0; margin-top:0.15rem; }
+.ct-important { background:rgba(192,57,43,0.1); color:var(--rouge); }
+.ct-onsen { background:rgba(70,130,180,0.1); color:var(--bleu); }
+.ct-hike { background:rgba(74,124,89,0.1); color:var(--vert); }
+.ct-rando { background:rgba(74,124,89,0.1); color:var(--vert); }
+
+.bagage-col-footer { padding:0.7rem 1.2rem; border-top:1px solid var(--creme-darker); background:var(--creme); display:flex; justify-content:space-between; align-items:center; }
+.progress-text { font-size:0.72rem; color:var(--gris); }
+.progress-bar-wrap { flex:1; margin:0 0.8rem; height:4px; background:var(--creme-darker); border-radius:2px; overflow:hidden; }
+.progress-bar { height:100%; background:var(--vert); border-radius:2px; transition:width 0.3s; }
+.reset-btn { font-size:0.7rem; color:var(--gris); background:none; border:none; cursor:pointer; padding:0; }
+.reset-btn:hover { color:var(--rouge); }
+
+.bagages-tips { background:rgba(201,168,76,0.07); border:1px solid rgba(201,168,76,0.25); border-radius:6px; padding:1rem 1.2rem; margin-top:1.2rem; font-size:0.8rem; color:var(--brun); line-height:1.6; }
+.bagages-tips strong { color:var(--encre); }
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-sun"></div>
+  <svg class="fuji" viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+    <defs>
+      <linearGradient id="fg" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" style="stop-color:#2c1810"/>
+        <stop offset="100%" style="stop-color:#1a0e0a"/>
+      </linearGradient>
+    </defs>
+    <path d="M350 18 L595 250 L105 250 Z" fill="#221410" opacity="0.95"/>
+    <path d="M350 18 L630 250 L70 250 Z" fill="#1a0e0a" opacity="0.45"/>
+    <path d="M350 18 L398 92 Q370 98 350 86 Q330 98 302 92 Z" fill="rgba(245,240,232,0.65)"/>
+    <path d="M0 205 Q175 190 350 200 Q525 210 700 200 L700 250 L0 250 Z" fill="#1a0e0a" opacity="0.8"/>
+    <ellipse cx="350" cy="247" rx="180" ry="7" fill="rgba(192,57,43,0.1)"/>
+  </svg>
+  <div class="hero-content">
+    <div class="hero-kanji">日本</div>
+    <div class="hero-subtitle">Guide de voyage — Japon</div>
+    <div class="hero-dates">2 — 23 Mai 2025</div>
+    <div class="hero-div"></div>
+  </div>
+  <div class="hero-scroll">
+    <span>Défiler</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- PRÉ-VOYAGE -->
+<section class="pre-voyage">
+  <div class="pre-voyage-inner">
+    <div class="section-label">⚠ À FAIRE AVANT LE DÉPART</div>
+    <h2>Réservations essentielles</h2>
+    <div class="alert-grid">
+      <div class="alert-card">
+        <h4>🎫 JR Pass — Obligatoire</h4>
+        <ul>
+          <li>Commander avant le départ : moins cher qu'au Japon</li>
+          <li>14 jours : ~50 000¥ (~313€) (~320€) · <a href="https://www.jrpass.com" target="_blank">jrpass.com</a></li>
+          <li>Valider à Narita à l'arrivée (guichet JR Exchange)</li>
+          <li>Couvre : Shinkansen, N'EX, trains JR longue distance</li>
+          <li>⚠ Ne couvre PAS les lignes Kintetsu, métros, bus privés</li>
+        </ul>
+      </div>
+      <div class="alert-card">
+        <h4>🌊 TeamLab Planets — Tokyo</h4>
+        <ul>
+          <li>Réservation obligatoire, créneau horaire fixe</li>
+          <li>Site officiel : <a href="https://teamlabplanets.dmm.com/en" target="_blank">teamlabplanets.dmm.com/en</a></li>
+          <li>Prix : ~3 200¥ (~20€) (~1,25€) (~20€) · Sold out 2–3 semaines à l'avance</li>
+          <li>Votre billet est au TeamLab Kyoto le 9 mai à 19h30 — vérifier l'adresse exacte (TeamLab Kyoto ≠ TeamLab Planets Toyosu)</li>
+          <li>CB ou PayPay acceptés en ligne</li>
+        </ul>
+      </div>
+      <div class="alert-card">
+        <h4>🏔 Ryokan Kawaguchiko — 19 mai</h4>
+        <ul>
+          <li>Réserver 3–6 mois avant · nuit avec repas kaiseki</li>
+          <li>Recommandés : Kozantei Ubuya, Fuji Matsuzono</li>
+          <li>Tarifs : 25 000–50 000¥/pers (~156–313€) repas inclus</li>
+          <li><a href="https://www.jalan.net" target="_blank">jalan.net</a> ou <a href="https://www.ikyu.com" target="_blank">ikyu.com</a> (sites japonais fiables)</li>
+        </ul>
+      </div>
+      <div class="alert-card or">
+        <h4>🚌 Bus Kamikochi — À LIRE</h4>
+        <ul>
+          <li>Depuis Hirayu (voiture garée) : <strong>sans réservation</strong></li>
+          <li>Nohi Bus — <a href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">nouhibus.co.jp</a></li>
+          <li>Depuis Matsumoto : <strong>réservation obligatoire 2025</strong></li>
+          <li>Alpico — <a href="https://visit-nagano.alpico.co.jp/timetable/kamikochi-matsumoto" target="_blank">alpico.co.jp</a></li>
+          <li>Réservations ouvertes 1 mois avant (ex: 15 mai → dispo le 15 avril)</li>
+        </ul>
+      </div>
+      <div class="alert-card vert">
+        <h4>🚗 Location voiture road trip</h4>
+        <ul>
+          <li>Prise à Kyoto le 11 mai matin · retour 18 mai</li>
+          <li>Traduction JAF obligatoire (pas le permis international — non reconnu au Japon !)</li>
+          <li>ETC card pour les péages (demander à l'agence)</li>
+          <li><a href="https://www.nipponrentacar.co.jp/en/" target="_blank">Nippon Rent-a-Car</a> ou <a href="https://rent.toyota.co.jp/en/" target="_blank">Toyota Rent-a-Car</a></li>
+          <li>Réserver au moins 1 mois à l'avance</li>
+        </ul>
+      </div>
+      <div class="alert-card vert">
+        <h4>📶 Connectivité & Paiement</h4>
+        <ul>
+          <li>SIM data ou pocket WiFi à commander avant · <a href="https://www.iijmio.jp/en/" target="_blank">IIJmio</a></li>
+          <li>Suica IC Card : retirer cash à l'aéroport (7-Bank ATM)</li>
+          <li>Apps : Google Maps offline, Google Translate (photo), Tabelog</li>
+          <li>Japan Transit Planner (horaires bus/trains)</li>
+          <li>Télécharger Google Maps hors ligne pour chaque région</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NAV -->
+<nav class="nav-sticky">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top">日本</a>
+    <a class="nav-tab" href="#tokyo1">Tokyo I</a>
+    <a class="nav-tab" href="#osaka">Osaka</a>
+    <a class="nav-tab" href="#nara">Nara</a>
+    <a class="nav-tab" href="#kyoto1">Kyoto</a>
+    <a class="nav-tab" href="#roadtrip">🚗 Road Trip</a>
+    <a class="nav-tab" href="#fuji">Fuji</a>
+    <a class="nav-tab" href="#tokyo2">Tokyo II</a>
+    <a class="nav-tab" href="#transports">Transports</a>
+    <a class="nav-tab" href="#pratique">Pratique</a>
+    <a class="nav-tab" href="#bagages">🧳 Bagages</a>
+  </div>
+</nav>
+
+<main class="main" id="top">
+
+<!-- ============================================================ -->
+<!--  TOKYO I  3–6 MAI                                           -->
+<!-- ============================================================ -->
+<section class="city-section" id="tokyo1">
+  <div class="city-header">
+    <div class="city-kanji">東京</div>
+    <div class="city-info">
+      <h2>Tokyo — Première séquence</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">3 – 6 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Louis Stage, Asakusa</span>
+        <span class="city-badge badge-transport">Arrivée Narita le 2</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ARRIVÉE 2 MAI -->
+  <div class="day-card open" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">3</div>
+      <div class="day-title-block">
+        <div class="day-title">Arrivée Narita → Asakusa · Senso-ji nocturne</div>
+        <div class="day-sub">Samedi 3 mai · Arrivée 16h → installation → balade nocturne</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Narita → Asakusa</div>
+        <div class="detail-line"><strong>Option recommandée :</strong> Limousine Bus direct Narita → Asakusa (~90 min, 2 800¥ (~5€)) <span class="badge-nonjr">Non JR</span></div>
+        <div class="detail-line"><strong>Alternative :</strong> N'EX jusqu'à Shinjuku puis Ginza Line → Asakusa (~90 min, 3 070¥) <span class="badge-jr">JR Pass ✓</span></div>
+      </div>
+      <div class="tip-box">💡 À Narita : récupérer la <strong>SIM data</strong>, retirer du cash au <strong>7-Bank ATM</strong>, acheter une carte <strong>Suica</strong> rechargeable. Limousine Bus le plus simple avec les bagages.</div>
+      <div class="visit-section">
+        <h4>🌙 Soir — Arrivée</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">19h–21h</span><span class="vl-dot"></span><div class="vl-content"><strong>Check-in & premier repas léger</strong> — Ramen ou izakaya sur <em>Nakamise-dori ou ruelles autour de Senso-ji. Ne pas forcer : décalage horaire.</em></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOLDEN WEEK TOKYO -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">🎏</div>
+      <div class="day-title-block">
+        <div class="day-title">Golden Week à Tokyo — Événements & Tips</div>
+        <div class="day-sub">3 – 6 mai · Ce qui se passe pendant votre séjour</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+
+      <div class="visit-section">
+        <h4>🎏 Événements en cours pendant votre séjour</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">2–6 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Koinobori partout dans Tokyo</strong> — guirlandes de carpes flottantes dans tout Tokyo : Tokyo Tower, balcons, au-dessus des rivières et parcs<em>Gratuit · Image iconique de la Golden Week · Inratable</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-nature">Iconique</span></div></div></li>
+          <li><span class="vl-time">30 avr–6 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Kurayami Matsuri — Festival des Ténèbres</strong> — Sanctuaire Okunitama-jinja à Fuchu<em>Festival de nuit avec défilé de mikoshi (palanquins sacrés) dans l'obscurité · Très local, loin du circuit touristique · 30–40 min depuis Asakusa</em><div class="vl-tags"><span class="tag tag-temple">Shinto</span><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">3–6 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Jiyugaoka Sweets Festa</strong> — le quartier Jiyugaoka transformé en festival de douceurs<em>Concerts, animations, maison en bonbons grandeur nature · Parfait pour l'amatrice de matcha et pâtisseries japonaises</em><div class="vl-tags"><span class="tag tag-matcha">Matcha</span><span class="tag tag-nature">Festival</span></div></div></li>
+          <li><span class="vl-time">Vacances</span><span class="vl-dot"></span><div class="vl-content"><strong>Craft Gyoza Festival — Parc Komazawa</strong> — Parc olympique de Komazawa<em>~20 stands · 30+ variations de gyoza artisanaux · Ambiance très conviviale</em><div class="vl-tags"><span class="tag tag-free">Street food</span></div></div></li>
+          <li><span class="vl-time">26 avr–6 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>NikuFes — Festival de la Viande · Odaiba</strong> — entrée gratuite<em>Concours de steak, stands wagyu · À combiner avec une sortie à Odaiba (Fuji TV, Gundam)</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">4 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Midori no Hi — Jour de la Nature</strong> — entrées gratuites<em>Jardins, parcs et zoos en accès gratuit ou réduit · Zoo d'Ueno gratuit ce jour-là · Animations spéciales</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-nature">Nature</span></div></div></li>
+          <li><span class="vl-time">5 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Kodomo no Hi — Jour des Enfants</strong><em>Ateliers, spectacles et animations dans plusieurs quartiers · Ambiance très festive dans tout Tokyo</em><div class="vl-tags"><span class="tag tag-nature">Festif</span></div></div></li>
+        </ul>
+
+        <h4>⚠️ Ce qu'il faut garder en tête</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">Bon à savoir</span><span class="vl-dot"></span><div class="vl-content"><strong>Tokyo plus calme que d'habitude</strong> — les habitants quittent la ville pendant la Golden Week<em>Certains spots phares sont paradoxalement plus tranquilles · Profitez-en !</em></div></li>
+          <li><span class="vl-time">À éviter</span><span class="vl-dot"></span><div class="vl-content"><strong>Grandes attractions aux heures de pointe</strong> — Senso-ji, Shibuya Crossing<em>Privilégier tôt le matin (avant 8h) ou en soirée</em></div></li>
+          <li><span class="vl-time">6 mai matin</span><span class="vl-dot"></span><div class="vl-content"><strong>Dernier jour Golden Week · Gare Tokyo chargée dès le matin</strong><em>Prendre le Shinkansen tôt avec siège réservé — ce que vous avez déjà prévu ✅</em><div class="vl-tags"><span class="tag tag-warn">Siège réservé obligatoire</span></div></div></li>
+        </ul>
+
+        <h4>🗺 Suggestion d'organisation sur vos 3 jours</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">3 mai soir</span><span class="vl-dot"></span><div class="vl-content"><strong>Arrivée · Installation KIN Hotel Asakusa</strong> — balade nocturne autour du Senso-ji<em>Moins de monde le soir · Lampions allumés · Premier contact avec Tokyo</em></div></li>
+          <li><span class="vl-time">4 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Jiyugaoka Sweets Festa + Koinobori Tokyo Tower (gratuit Midori no Hi) + Daikanyama/Nakameguro</strong><em>Journée quartiers branchés et douceurs japonaises · Zoo Ueno gratuit si vous passez par là</em></div></li>
+          <li><span class="vl-time">5 mai</span><span class="vl-dot"></span><div class="vl-content"><strong>Jump Shop & Animate pour Benjamin · Kurayami Matsuri le soir à Fuchu si d'attaque</strong><em>Journée One Piece le jour · Festival des Ténèbres en soirée pour finir en beauté</em></div></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JOUR 3 -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">4</div>
+      <div class="day-title-block">
+        <div class="day-title">Senso-ji · Zoo Ueno · Harajuku · Shimokitazawa</div>
+        <div class="day-sub">Dimanche 4 mai · Midori no Hi — Senso-ji tôt, Zoo gratuit, Vintage, Rooftop</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="tip-box">💡 Premier vrai jour plein. Lever tôt pour Senso-ji vide, One Piece le matin, Yanaka l'après-midi pour souffler. Dîner libre autour d'Asakusa.</div>
+      <div class="visit-section">
+        <h4>🌅 Tôt matin</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">6h30–8h</span><span class="vl-dot"></span><div class="vl-content"><strong>Senso-ji avant la foule</strong> — Lampions au lever du soleil, Nakamise-dori vide, omikuji<em>Gratuit · La magie disparaît après 9h</em><div class="vl-tags"><span class="tag tag-temple">Temple</span><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">8h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Petit déjeuner Asakusa</strong> — Konbini ou boulangerie de quartier</div></li>
+        </ul>
+        <h4>🎮 Matin — One Piece</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Jump Shop Akihabara</strong> — Goodies officiels OP, manga, exclusivités<em>Accès : Yamanote Line → Akihabara (~15 min depuis Asakusa)</em><div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+          <li><span class="vl-time">10h</span><span class="vl-dot"></span><div class="vl-content"><strong>Animate Akihabara</strong> — 8 étages, figurines, CD drama<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+          <li><span class="vl-time">11h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Yamashiroya — Ueno</strong> — 8 étages de jouets et figurines · 5 min à pied depuis Akihabara<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+        </ul>
+        <h4>🍜 Déjeuner</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ramen à Ueno</strong> — Plusieurs enseignes autour de la gare · ~1 000¥ (~6€)</div></li>
+        </ul>
+        <h4>🏘 Après-midi — Yanaka</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Cimetière de Yanaka</strong> — Calme absolu, chats errants, cerisiers, vrai Tokyo<div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-nature">Calme</span></div></div></li>
+          <li><span class="vl-time">15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Yanaka Ginza</strong> — Rue commerçante locale, artisans, menchi-katsu chaud à emporter (~200¥)<div class="vl-tags"><span class="tag tag-matcha">Street food</span></div></div></li>
+          <li><span class="vl-time">16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Café matcha Yanaka</strong> — Vieille maison japonaise reconvertie<div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+          <li><span class="vl-time">17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Retour Asakusa</strong> — 20 min à pied ou métro Chiyoda Line → Nezu</div></li>
+        </ul>
+        <h4>🍺 Soir</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">19h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner selon humeur</strong> — Hoppy-dori (izakaya typique Asakusa) · Choisir un noren rouge qui vous attire<div class="vl-tags"><span class="tag tag-temple">Izakaya</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- JOUR 4 -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">5</div>
+      <div class="day-title-block">
+        <div class="day-title">Akihabara · Yanaka · Shinjuku · Kurayami Matsuri</div>
+        <div class="day-sub">Lundi 5 mai · Kodomo no Hi — One Piece, Yanaka, Festival des Ténèbres</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="tip-box">💡 Midori no Hi — Zoo d'Ueno gratuit. Journée en 3 temps : zoo tôt, vintage Harajuku → Shimokitazawa l'après-midi, Shibuya rooftop au coucher du soleil.</div>
+      <div class="visit-section">
+        <h4>🐼 Tôt matin — Zoo gratuit</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">7h30–9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Zoo d'Ueno — Gratuit (Midori no Hi)</strong> — Pandas géants, gorilles, girafes<em>Ouverture 9h30 · Arriver tôt — file possible · Habituellement 600¥</em><div class="vl-tags"><span class="tag tag-free">Gratuit ce jour</span><span class="tag tag-nature">Zoo</span></div></div></li>
+        </ul>
+        <h4>🎀 Matin — Harajuku vintage</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Cat Street (Ura-Harajuku)</strong> — Boutiques vintage, créateurs indépendants<div class="vl-tags"><span class="tag tag-vintage">Vintage</span></div></div></li>
+          <li><span class="vl-time">9h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Kinji Harajuku</strong> — Sacs & vêtements 2ème main, prix accessibles<div class="vl-tags"><span class="tag tag-vintage">Sacs</span></div></div></li>
+          <li><span class="vl-time">10h</span><span class="vl-dot"></span><div class="vl-content"><strong>Flamingo Harajuku</strong> — Sacs triés par couleur, maroquinerie vintage<div class="vl-tags"><span class="tag tag-vintage">Sacs</span></div></div></li>
+          <li><span class="vl-time">11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Meiji Jingu</strong> — Forêt urbaine calme, sanctuaire shinto · 10 min à pied<div class="vl-tags"><span class="tag tag-temple">Shinto</span><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Matcha Stand Maruni</strong> — Matcha latte & wagashi<div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+        </ul>
+        <h4>🍱 Déjeuner</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">12h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Konbini lunch</strong> — Onigiri + salade, manger au parc Yoyogi</div></li>
+        </ul>
+        <h4>🧥 Après-midi — Shimokitazawa</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–17h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Shimokitazawa — Eldorado vintage</strong><em>Accès : Odakyu Line depuis Shinjuku ~10 min · 220¥</em><div class="vl-tags"><span class="tag tag-vintage">Shimokitazawa</span></div></div></li>
+          <li><span class="vl-time">14h</span><span class="vl-dot"></span><div class="vl-content"><strong>Flamingo Shimokitazawa</strong> — THE adresse sacs & maroquinerie<div class="vl-tags"><span class="tag tag-vintage">Sacs</span></div></div></li>
+          <li><span class="vl-time">15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ragtag</strong> — Marques japonaises haut de gamme 2ème main</div></li>
+          <li><span class="vl-time">16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Treasure Factory</strong> — Espace immense, généraliste<div class="vl-tags"><span class="tag tag-vintage">Sacs</span></div></div></li>
+        </ul>
+        <h4>🌆 Soir — Shibuya</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Scramble Square Rooftop (45F)</strong> — Vue Shibuya Crossing au coucher du soleil<em>2 000¥ (~13€) · <a href="https://www.shibuya-scramble-square.com/sky/" target="_blank">shibuya-scramble-square.com/sky</a></em><div class="vl-tags"><span class="tag tag-nature">Vue</span></div></div></li>
+          <li><span class="vl-time">19h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner izakaya Shibuya</strong> — Ruelles derrière Shibuya Station<div class="vl-tags"><span class="tag tag-temple">Izakaya</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- JOUR 5 -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">6</div>
+      <div class="day-title-block">
+        <div class="day-title">Check-out · Shinkansen Tokyo → Osaka</div>
+        <div class="day-sub">Mercredi 6 mai · Check-out · Shinkansen 9h → Osaka 12h</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="tip-box">💡 Kodomo no Hi — animations festives dans tout Tokyo. Soirée forte : Kurayami Matsuri à Fuchu (festival des ténèbres) puis Golden Gai pour finir.</div>
+      <div class="visit-section">
+        <h4>🗺 Matin — One Piece Shinjuku</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Jump Shop Shinjuku</strong> — Takashimaya Times Square B1 · goodies officiels OP<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+          <li><span class="vl-time">10h</span><span class="vl-dot"></span><div class="vl-content"><strong>Animate Shinjuku</strong> — 7 étages, figurines, CD drama<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+        </ul>
+        <h4>🌿 Matinée — Shinjuku Gyoen</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Shinjuku Gyoen</strong> — Jardins nationaux, glycines et roses en mai<em>500¥ (~3€) · Matcha au pavillon japonais</em><div class="vl-tags"><span class="tag tag-nature">Jardins</span><span class="tag tag-matcha">Matcha</span></div></div></li>
+        </ul>
+        <h4>🍜 Déjeuner</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h</span><span class="vl-dot"></span><div class="vl-content"><strong>Omoide Yokocho</strong> — Yakitori au charbon, ruelle des souvenirs derrière Shinjuku Station West · ~1 500¥</div></li>
+        </ul>
+        <h4>🏙 Après-midi</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Observatoire Métropole Tokyo</strong> — 202m, vue 360°, vue Fuji par beau temps · Gratuit<div class="vl-tags"><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Pause hôtel</strong> — Récupération avant la soirée</div></li>
+        </ul>
+        <h4>🏮 Soirée — Kurayami Matsuri à Fuchu</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">18h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Départ pour Fuchu</strong> — Keio Line depuis Shinjuku → Fuchu Station (~25 min · 330¥ / ~2€)<em>Sanctuaire Okunitama-jinja · Dernier soir du festival (30 avr–6 mai)</em></div></li>
+          <li><span class="vl-time">19h–21h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kurayami Matsuri — Festival des Ténèbres</strong> — Défilé de mikoshi dans l'obscurité<em>Gratuit · Très local · Ambiance unique, loin du circuit touristique</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-temple">Festival shinto</span></div></div></li>
+          <li><span class="vl-time">21h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Retour Shinjuku + Golden Gai</strong> — Un verre dans un bar manga ou One Piece<div class="vl-tags"><span class="tag tag-op">Bar thématique</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- JOUR 6 transition -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">6</div>
+      <div class="day-title-block">
+        <div class="day-title">Arrivée Osaka · Château · Dotonbori · Animate</div>
+        <div class="day-sub">Mercredi 6 mai · Arrivée Shin-Osaka 12h · Après-midi & soirée Osaka</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Tokyo → Osaka (Shin-Osaka)</div>
+        <div class="detail-line">Shinkansen <strong>Nozomi</strong> — 2h30 <span class="badge-nonjr">Billet à l'unité ~91€/pers</span></div>
+        <div class="detail-line">Shinkansen <strong>Nozomi</strong> — départ Tokyo 9h · Arrivée Shin-Osaka <strong>12h</strong> · Siège E côté fenêtre pour vue Fuji</div>
+        <div class="detail-line">Billet à l'unité : ~14 500¥ (~91€)/pers · <a href="https://keikaku.fr/billets-train-japon" target="_blank">Réserver sur keikaku.fr</a> — siège E pour vue Fuji</div>
+        <div class="detail-line">Vue sur le <strong>Mont Fuji</strong> à droite (côté fenêtre gauche, sens de marche) entre Shin-Fuji et Mishima (~45 min après Tokyo)</div>
+      </div>
+      <div class="tip-box">💡 Acheter un <strong>ekiben</strong> (bento de gare) à Tokyo Station avant départ — tradition ferroviaire japonaise. Variétés locales, 1 000–1 500¥ (~9€).</div>
+      <div class="visit-section">
+        <h4>🦙 Après-midi Osaka</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h–19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dotonbori</strong> — canal, enseigne Glico, takoyaki Aizuya, okonomiyaki Mizuno<em>Métro depuis Shin-Osaka : Midosuji Line → Namba (20 min, 280¥ (~1,75€))</em></div></li>
+          <li><span class="vl-time">16h–19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Den Den Town</strong> — figurines OP, électronique, Super Kids Land<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  OSAKA  6–7 MAI                                             -->
+<!-- ============================================================ -->
+<section class="city-section" id="osaka">
+  <div class="city-header">
+    <div class="city-kanji">大阪</div>
+    <div class="city-info">
+      <h2>Osaka</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">6 – 7 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Chuo-ku, Hiranomachi</span>
+      </div>
+    </div>
+  </div>
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">7</div>
+      <div class="day-title-block">
+        <div class="day-title">Château d'Osaka · Dotonbori · Animate · Shinsekai</div>
+        <div class="day-sub">Mercredi 6 mai après-midi & soir · Arrivée 12h · Programme Osaka</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="tip-box">💡 Arrivée 12h à Shin-Osaka. Belle après-midi et soirée complètes. Osaka en une nuit : l'essentiel bien fait plutôt que tout survoler.</div>
+      <div class="visit-section">
+        <h4>🏯 Après-midi — Arrivée & Château</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Arrivée Shin-Osaka</strong> → métro Midosuji Line → hôtel Chuo-ku (~20 min · 280¥)<em>Laisser les bagages à l'hôtel · Check-in 15h en général mais dépôt possible</em></div></li>
+          <li><span class="vl-time">13h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Château d'Osaka depuis le parc</strong> — Vue iconique, photos, douves et jardins<em>Gratuit depuis le parc · 20 min sur place · L'intérieur est un musée standard, on skippe</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-temple">Photo</span></div></div></li>
+          <li><span class="vl-time">14h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Dotonbori</strong> — Canal, enseigne Glico, takoyaki Aizuya (fondé 1933), ambiance Osaka<div class="vl-tags"><span class="tag tag-matcha">Street food</span></div></div></li>
+          <li><span class="vl-time">15h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Konbini lunch tardif ou takoyaki debout</strong> — On est à Osaka, manger dans la rue c'est la règle</div></li>
+        </ul>
+        <h4>🗺 Fin d'après-midi — One Piece</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Den Den Town</strong> — Équivalent Akihabara d'Osaka · figurines, goodies OP<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+          <li><span class="vl-time">16h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Animate Osaka Nipponbashi</strong> — 8 étages, exclusivités OP Osaka · Super Kids Land à côté<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+        </ul>
+        <h4>🌃 Soir — Shinsekai</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">18h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Shinsekai</strong> — Quartier rétro, tours Tsutenkaku illuminées la nuit<div class="vl-tags"><span class="tag tag-temple">Rétro</span></div></div></li>
+          <li><span class="vl-time">19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner kushikatsu chez Daruma</strong> — Brochettes panées, règle d'or : pas de double trempage dans la sauce !<em>Réservation possible : <a href="https://www.daruma.co.jp" target="_blank">daruma.co.jp</a></em><div class="vl-tags"><span class="tag tag-matcha">Kushikatsu</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  NARA  7–8 MAI                                              -->
+<!-- ============================================================ -->
+<section class="city-section" id="nara">
+  <div class="city-header">
+    <div class="city-kanji">奈良</div>
+    <div class="city-info">
+      <h2>Nara</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">7 – 8 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Takabatakecho</span>
+      </div>
+    </div>
+  </div>
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">7–8</div>
+      <div class="day-title-block">
+        <div class="day-title">Cerfs · Todai-ji · Yoshikien · Kasuga Taisha · Kofuku-ji nocturne</div>
+        <div class="day-sub">Jeudi 7 mai · Journée complète Nara · Nuit Takabatakecho</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="visit-section">
+        <h4>🦌 Matin — Nara</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">8h45</span><span class="vl-dot"></span><div class="vl-content"><strong>Cerfs du parc de Nara</strong> — shika senbei (biscuits cerfs, 200¥/paquet)<div class="vl-tags"><span class="tag tag-nature">Cerfs libres</span></div></div></li>
+          <li><span class="vl-time">7h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Todai-ji</strong> — Grand Bouddha en bronze, plus grand du monde<em>600¥ · Ouverture 7h30 · Arriver à l'ouverture impératif</em><div class="vl-tags"><span class="tag tag-temple">UNESCO</span></div></div></li>
+          <li><span class="vl-time">9h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Jardins Yoshikien & Isuien</strong> — vue sur pagode 5 étages, maisons de thé<em>Yoshikien 250¥ (gratuit parfois pour étrangers)</em><div class="vl-tags"><span class="tag tag-nature">Jardins</span><span class="tag tag-matcha">Thé</span></div></div></li>
+          <li><span class="vl-time">11h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Nakatanidou</strong> — mochi frais préparés à la main en direct<div class="vl-tags"><span class="tag tag-matcha">Matcha mochi</span></div></div></li>
+          <li><span class="vl-time">13h–16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kasuga Taisha + Forêt primaire</strong> — 3 000 lanternes, forêt UNESCO<em>Gratuit accès forêt · Sanctuaire intérieur 500¥</em><div class="vl-tags"><span class="tag tag-temple">Shinto</span><span class="tag tag-nature">Forêt</span><span class="tag tag-unesco">UNESCO</span></div></div></li>
+        </ul>
+      </div>
+      <div class="transport-box" style="margin-top:0.8rem">
+        <h4>🏮 Soirée — Nara by night</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Retour hôtel Takabatakecho</strong> — poser les affaires, se rafraîchir</div></li>
+          <li><span class="vl-time">19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kofuku-ji illuminé</strong> — Pagode à 5 étages éclairée la nuit, à 5 min à pied de l'hôtel<em>Gratuit · Une des plus belles vues nocturnes de Nara</em><div class="vl-tags"><span class="tag tag-free">Gratuit</span><span class="tag tag-temple">Nuit</span></div></div></li>
+          <li><span class="vl-time">20h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner Naramachi</strong> — Vieilles maisons marchandes reconverties en restaurants · Cuisine locale, kakinoha-sushi (sushi feuille de kakis)<div class="vl-tags"><span class="tag tag-matcha">Local</span></div></div></li>
+        </ul>
+        <div class="route">Nara → Kyoto</div>
+        <div class="detail-line">Kintetsu Kyoto Line — 35–45 min <span class="badge-nonjr">Non JR · 760¥</span> · ou JR ~50 min <span class="badge-jr">JR Pass ✓</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  KYOTO  8–11 MAI                                            -->
+<!-- ============================================================ -->
+<section class="city-section" id="kyoto1">
+  <div class="city-header">
+    <div class="city-kanji">京都</div>
+    <div class="city-info">
+      <h2>Kyoto</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">8 – 11 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Kyoto</span>
+        <span class="city-badge badge-transport">Départ road trip 11 mai</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">8–9</div>
+      <div class="day-title-block">
+        <div class="day-title">Arashiyama · Fushimi Inari · Gion</div>
+        <div class="day-sub">Vendredi 8 – Samedi 9 mai</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="warn-box"><strong>⚠ Arrivée TRÈS tôt impérative</strong> — Bambou bondé après 9h, Fushimi Inari bondé après 10h. Arriver à 6h30–7h pour la magie.</div>
+      <div class="visit-section">
+        <h4>🎋 Jour 8 — Arashiyama</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">6h30–9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Forêt de bambou de Sagano</strong> — lumière dorée du matin, quasi vide<em>Gratuit · Chemin ~500m · Continuer vers Tenryu-ji (500¥)</em><div class="vl-tags"><span class="tag tag-nature">Bambou</span><span class="tag tag-temple">Jardin Zen</span></div></div></li>
+          <li><span class="vl-time">9h–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Parc aux singes Iwatayama</strong> — 160 marches, macaques, vue sur Kyoto<em>550¥ (~3,50€) · Nourrir les singes à l'intérieur de la cabane</em><div class="vl-tags"><span class="tag tag-nature">Singes</span></div></div></li>
+          <li><span class="vl-time">11h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Déjeuner Uji-Yamashiro / Shogetsu</strong> — kaiseki face à la rivière Oi<div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+          <li><span class="vl-time">14h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Fushimi Inari</strong> — torii vermillon, monter à la 4e station Yotsutsuji (45 min)<em>Gratuit · Accès : JR Inari Station (JR Pass)</em><div class="vl-tags"><span class="tag tag-temple">Shinto</span><span class="tag tag-nature">Randonnée</span><span class="tag tag-free">Gratuit</span></div></div></li>
+          <li><span class="vl-time">18h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Gion au crépuscule</strong> — Hanamikoji-dori, espoir d'apercevoir une geisha<div class="vl-tags"><span class="tag tag-temple">Geisha</span></div></div></li>
+        </ul>
+        <h4>🏛 Jour 9 — Temples</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kinkaku-ji</strong> — Temple d'Or à l'ouverture<em>500¥ · Arriver à 9h pile</em><div class="vl-tags"><span class="tag tag-temple">UNESCO</span></div></div></li>
+          <li><span class="vl-time">10h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ryoan-ji</strong> — jardin de pierres zen le plus célèbre du monde<em>600¥ · Méditer 30 min devant les 15 pierres</em></div></li>
+          <li><span class="vl-time">13h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Chemin du Philosophe → Nanzen-ji → Heian Jingu</strong><em>Nanzen-ji gratuit · Heian jardins 600¥</em><div class="vl-tags"><span class="tag tag-nature">Balade</span><span class="tag tag-matcha">Cafés matcha en chemin</span></div></div></li>
+          <li><span class="vl-time">17h–19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kiyomizu-dera au coucher du soleil</strong> — montée par Ninenzaka/Sannenzaka<em>400¥ (~2,50€) · Source Otowa-no-taki</em><div class="vl-tags"><span class="tag tag-temple">UNESCO</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">10</div>
+      <div class="day-title-block">
+        <div class="day-title">Nishiki Market · Nijo-jo · Ginkaku-ji</div>
+        <div class="day-sub">Dimanche 10 mai</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="visit-section">
+        <h4>🐟 Matin</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">8h–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Nishiki Market</strong> — 400m, 130 boutiques, "La Cuisine de Kyoto"<em>Arriver tôt (8h) · Gratuit à parcourir · Tsukemono, tofu, matcha mochi</em><div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+          <li><span class="vl-time">11h–12h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Nijo-jo</strong> — planchers rossignols, peintures panneaux coulissants<em>1 300¥ (~8€) (~2€) · <a href="https://nijo-jocastle.city.kyoto.lg.jp/en/" target="_blank">nijo-jocastle.city.kyoto.lg.jp</a></em></div></li>
+        </ul>
+        <h4>🏔 Après-midi</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ginkaku-ji</strong> — Temple d'Argent, jardin zen, mer de sable<em>500¥ · Chemin du Philosophe débute ici</em><div class="vl-tags"><span class="tag tag-temple">UNESCO</span></div></div></li>
+        </ul>
+        <h4>🎌 Soir</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">17h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Ponto-cho</strong> — terrasses kawayuka sur la rivière Kamo<em>Réserver à l'avance en mai · cuisine kyoaise</em></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">11</div>
+      <div class="day-title-block">
+        <div class="day-title">Récupération voiture → Amanohashidate → Ine → Hôtel Miyazu</div>
+        <div class="day-sub">Lundi 11 mai · Départ road trip · Hôtel 1 : Uoya 969, Miyazu</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 1 — Miyazu</strong>
+          969 Uoya, Miyazu, Kyoto 626-0015 · 1 nuit
+          <a href="https://maps.google.com/?q=969+Uoya+Miyazu+Kyoto" target="_blank">📍 Voir sur Google Maps</a>
+        </div>
+      </div>
+      <div class="transport-box">
+        <div class="route">Kyoto → Amanohashidate</div>
+        <div class="detail-line">Voiture — Route 9 + Autoroute San'in Kinki — ~180 km, ~2h30 · péage ~1 800¥ (~11€)</div>
+        <div class="detail-line">Prise voiture à Kyoto Station (Nippon ou Toyota Rent-a-Car)</div>
+      </div>
+      <div class="warn-box"><strong>⚠ Récupérer la voiture dès 8h.</strong> Vérifier : siège, ETC card, GPS. Plein d'essence avant départ. Conduire à gauche !</div>
+      <div class="visit-section">
+        <h4>🌉 Matinée — Amanohashidate</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">10h30–13h</span><span class="vl-dot"></span><div class="vl-content"><strong>Amanohashidate Viewland</strong> — télésiège 1 000¥ (~6€), vue matanozoki (regarder entre les jambes !)<em>Ouverture 9h · <a href="http://www.viewland.jp/" target="_blank">viewland.jp</a></em><div class="vl-tags"><span class="tag tag-nature">Vue panoramique</span></div></div></li>
+          <li><span class="vl-time">13h</span><span class="vl-dot"></span><div class="vl-content"><strong>Vélo sur la barre de sable</strong> — 3,6 km entre mer et lac, location sur place ~1 500¥/2h (~9€)</div></li>
+        </ul>
+        <h4>⛵ Après-midi — Ine</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">15h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Village de funaya d'Ine</strong> — 230 maisons-bateaux sur l'eau<em>Route ~30 min depuis Amanohashidate · Croisière 670¥ (~4€), 30 min · <a href="https://www.ine-kankou.jp/" target="_blank">ine-kankou.jp</a></em><div class="vl-tags"><span class="tag tag-nature">Mer</span><span class="tag tag-temple">Village</span></div></div></li>
+          <li><span class="vl-time">17h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner sashimi frais</strong> — restaurant funaya face à la baie</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  ROAD TRIP  11–18 MAI                                       -->
+<!-- ============================================================ -->
+<section class="city-section" id="roadtrip">
+  <div class="city-header">
+    <div class="city-kanji">旅</div>
+    <div class="city-info">
+      <h2>Road Trip — Côte, Alpes & UNESCO</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">11 – 18 Mai</span>
+        <span class="city-badge badge-hotel">🚗 6 hôtels · ~900 km</span>
+        <span class="city-badge badge-transport">Voiture location Kyoto</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW TABLE -->
+  <div style="overflow-x:auto; margin-bottom:1.2rem">
+    <table class="overview-table">
+      <thead>
+        <tr><th>Jour</th><th>Date</th><th>Trajet</th><th>Durée</th><th>Hôtel</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>J1</td><td>11 mai</td><td>Kyoto → Amanohashidate → Ine → <strong>Miyazu</strong></td><td>~3h30</td><td>H1 · Uoya 969</td></tr>
+        <tr><td>J2</td><td>12 mai</td><td>Miyazu → <strong>Takayama</strong></td><td>~3h30</td><td>H2 · Matsunokimachi 13-1 (nuit 1)</td></tr>
+        <tr><td>J3</td><td>13 mai</td><td>Base Takayama + excursion <strong>Kamikochi</strong> (bus)</td><td>~50km + bus</td><td>H2 · Matsunokimachi (nuit 2)</td></tr>
+        <tr><td>J4</td><td>14 mai</td><td>Takayama → <strong>Sawando (Vallée Azumi)</strong></td><td>~1h30</td><td>H3 · Guesthouse Tomoshibi · Azumi 4166-2</td></tr>
+        <tr><td>J5</td><td>15 mai</td><td>Azumi → Gokayama → <strong>Shirakawa-go</strong></td><td>~2h</td><td>H4 · Hatogaya 318-1</td></tr>
+        <tr><td>J6</td><td>16 mai</td><td>Shirakawa-go → Wajima → <strong>Notojima</strong></td><td>~3h30</td><td>H5 · HaNaMi Notojima</td></tr>
+        <tr><td>J7</td><td>17 mai</td><td>Notojima → <strong>Kanazawa</strong></td><td>~1h30</td><td>H6 · Tokyu Stay Kanazawa</td></tr>
+        <tr><td>J8</td><td>18 mai</td><td>Kanazawa → <strong>Kyoto</strong> (restitution voiture)</td><td>~2h30</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- J12 MIYAZU → TAKAYAMA -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">12</div>
+      <div class="day-title-block">
+        <div class="day-title">Miyazu → Takayama — Alpes Hida</div>
+        <div class="day-sub">Lundi 12 mai · Hôtel 2 · Matsunokimachi 13-1, Takayama</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 2 — Takayama (2 nuits : 12 & 13 mai)</strong>
+          13-1 Matsunokimachi, Takayama, Gifu 506-0802
+          <a href="https://maps.google.com/?q=13-1+Matsunokimachi+Takayama+Gifu" target="_blank">📍 Google Maps</a>
+        </div>
+      </div>
+      <div class="transport-box">
+        <div class="route">Miyazu → Takayama</div>
+        <div class="detail-line">Voiture — Route 9 → Route 27 → Route 158 — ~200 km, ~3h30</div>
+        <div class="detail-line">Péage estimé : ~1 500¥ · Traversée de la forêt Hida en montagne</div>
+      </div>
+      <div class="visit-section">
+        <h4>🏘 Arrivée Takayama — Après-midi</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h–16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Sanmachi Suji</strong> — ruelles Edo, brasseries de saké (sugidama = boule cèdre sur façade = brasserie)<div class="vl-tags"><span class="tag tag-temple">Edo</span></div></div></li>
+          <li><span class="vl-time">16h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Jinya de Takayama</strong> — seul gouvernement samouraï conservé au Japon<em>440¥ (~3€) · <a href="https://jinya.gifu.jp/en/" target="_blank">jinya.gifu.jp</a> · Fermé lundis</em></div></li>
+          <li><span class="vl-time">18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner Hida beef</strong> — hoba-miso (bœuf grillé sur feuille de magnolia) ou mitarashi dango<div class="vl-tags"><span class="tag tag-matcha">Local</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J13 KAMIKOCHI -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">13</div>
+      <div class="day-title-block">
+        <div class="day-title">Kamikochi + Hida Folk Village</div>
+        <div class="day-sub">Mardi 13 mai · Nuit 2 Takayama · Alpes Japonaises</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <!-- BUS GUIDE -->
+      <div class="bus-guide">
+        <h4>🚌 Guide complet — Bus Kamikochi depuis Takayama</h4>
+        <table class="bus-table">
+          <thead>
+            <tr><th>Trajet</th><th>Compagnie</th><th>Durée</th><th>Tarif adulte</th><th>Réservation</th><th>Site</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Takayama → Hirayu Onsen</td>
+              <td>Nohi Bus</td>
+              <td>~60 min</td>
+              <td>~1 400¥</td>
+              <td><span class="res-non">Non requise</span></td>
+              <td><a href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">nouhibus.co.jp ↗</a></td>
+            </tr>
+            <tr>
+              <td>Hirayu (HO37) → Kamikochi (K30)</td>
+              <td>Nohi Bus</td>
+              <td>~25 min</td>
+              <td>1 400¥ A/R (7j valable)</td>
+              <td><span class="res-non">Non requise · Achat jour même</span></td>
+              <td><a href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">nouhibus.co.jp ↗</a></td>
+            </tr>
+            <tr>
+              <td><strong>Votre option</strong> : Parking Akandana (1km avant Hirayu) → Kamikochi</td>
+              <td>Nohi Bus</td>
+              <td>~20 min</td>
+              <td>inclus (parking 600¥/voiture)</td>
+              <td><span class="res-non">Non requise</span></td>
+              <td><a href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">nouhibus.co.jp ↗</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="margin-top:0.7rem; font-size:0.75rem; color:rgba(245,240,232,0.6); line-height:1.5">
+          Premier départ Hirayu → Kamikochi : <strong style="color:var(--or-light)">6h30</strong> · puis toutes les 30 min jusqu'à 16h30<br>
+          Dernier retour Kamikochi → Hirayu : <strong style="color:var(--or-light)">17h30</strong><br>
+          Tel Nohi Bus : <strong style="color:var(--or-light)">0577-32-1688</strong> (9h–17h)
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <strong>⚠ RÈGLE ABSOLUE :</strong> Les voitures personnelles sont <strong>INTERDITES à Kamikochi toute l'année.</strong><br>
+        Garer à <strong>Parking Akandana</strong> (recommandé, moins bondé que Hirayu) ou Hirayu Bus Terminal. Bus obligatoire depuis là.
+      </div>
+
+      <div class="visit-section">
+        <h4>🌄 Kamikochi — Programme journée complète</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">5h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Départ depuis Takayama</strong> — ~40 min de route jusqu'à Hirayu/Akandana</div></li>
+          <li><span class="vl-time">6h20</span><span class="vl-dot"></span><div class="vl-content"><strong>Parking Akandana</strong> — garer la voiture (600¥), prendre le bus 6h30</div></li>
+          <li><span class="vl-time">7h00</span><span class="vl-dot"></span><div class="vl-content"><strong>Taisho-ike</strong> — lac aux troncs morts, reflets des Alpes enneigées au soleil levant<em>Descendre à l'arrêt Taisho-ike · 1er arrêt dans la vallée</em><div class="vl-tags"><span class="tag tag-nature">Alpes 1 500m</span></div></div></li>
+          <li><span class="vl-time">7h45</span><span class="vl-dot"></span><div class="vl-content"><strong>Kappa-bashi</strong> — pont suspendu iconique, vue sur Hotaka (3 190m)<em>Le cœur de Kamikochi · photo incontournable</em></div></li>
+          <li><span class="vl-time">8h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Randonnée Myōjin-ike</strong> — étang sacré dans la forêt primaire<em>4 km A/R depuis Kappa-bashi · terrain plat · ~2h · macaques japonais souvent visibles</em><div class="vl-tags"><span class="tag tag-nature">Randonnée</span></div></div></li>
+          <li><span class="vl-time">12h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Déjeuner Gosenjaku Lodge</strong> — curry japonais ou set repas avec vue Hotaka</div></li>
+          <li><span class="vl-time">14h–15h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Balade libre Tashiro-ike</strong> — autre étang magnifique à mi-chemin<em>Retour bus recommandé : 15h30 ou 16h depuis Kappa-bashi</em></div></li>
+          <li><span class="vl-time">16h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Onsen Hirayu no Yu</strong> — source sulfureuse naturelle, vue montagnes<em>750¥ (~5€) · À Hirayu en reprenant la voiture · 20 min de relaxation méritée</em><div class="vl-tags"><span class="tag tag-onsen">Onsen naturel</span></div></div></li>
+        </ul>
+        <h4>🏛 Option matin suivant — Hida Folk Village (Jour 14 matin avant départ)</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">8h30–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Hida Folk Village (Hida no Sato)</strong> — 30 maisons gasshō-zukuri, artisans en activité<em>700¥ (~4€) · <strong>Pas de réservation nécessaire</strong>, achat sur place · <a href="https://www.hidanosato-tpc.jp/en/" target="_blank">hidanosato-tpc.jp</a> · Bus Sarubobo depuis Takayama Station 100¥ (~0,60€)</em><div class="vl-tags"><span class="tag tag-temple">Culture Hida</span><span class="tag tag-nature">Alpes</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J14 MATSUMOTO/AZUMI -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">14</div>
+      <div class="day-title-block">
+        <div class="day-title">Takayama → Vallée Azumi / Matsumoto</div>
+        <div class="day-sub">Mercredi 14 mai · Hôtel 3 · Azumi 4166-2</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 3 — Guesthouse Tomoshibi, Sawando (Vallée d'Azumi) ⭐ 4,5/5</strong>
+          4166-2 Azumi, Sawando, Matsumoto, Nagano 390-1514 · 1 nuit · 6 050–14 520¥ (~38–91€)
+          <a href="https://maps.google.com/?q=4166-2+Azumi+Matsumoto+Nagano" target="_blank">📍 Google Maps</a>
+        </div>
+      </div>
+      <div class="tip-box">
+        🏔 <strong>Oui, vous êtes vraiment dans la vallée alpine !</strong> Sawando est le terminal de bus côté Nagano pour Kamikochi. Parking privé payant sur place, accès voiture sans problème.<br><br>
+        🌊 <strong>Cascades à faire à pied ou en voiture depuis l'hôtel :</strong><br>
+        — <strong>Cascade de Zengoro (~6 km voiture, ⭐ 4,4)</strong> — la plus belle de la région selon les avis. Balade facile depuis le parking, passerelle en bois face à la chute. Eau très volumineuse en mai (fonte des neiges). Parking gratuit sur place.<br>
+        — <strong>Cascade de Bandokoro (~10 km voiture, ⭐ 4,3)</strong> — 5 min de marche depuis le parking (escaliers raides mais rapides). Vue imprenable, souvent personne. Possibilité de faire le tour complet avec 2 autres petites cascades proches. Toilettes + parking gratuit.<br>
+        — <strong>Gorges de Senganbuchi (~10 km voiture, ⭐ 4,3)</strong> — promenade le long de la rivière Koonogawa, eaux turquoise, très calme. Chemin avec montées et descentes, 1–2h A/R.<br>
+        — <strong>Cascade Ryujin (~14 km voiture)</strong> — sur la route de Shirahone Onsen, chute dans une caverne calcaire, lieu spirituel shinto. S'y arrêter en passant (pas de vrai parking, juste un arrêt rapide).<br>
+        — <strong>Rivière Azusa</strong> — balade directement depuis l'hôtel le long de l'eau, 30 min à pied<br><br>
+        💡 <strong>Suggestion journée :</strong> Zengoro le matin tôt (lumière dorée sur la cascade) → Bandokoro en fin de matinée → Senganbuchi l'après-midi → Onsen Shirahone en fin de journée avant de repartir vers Shirakawa-go le lendemain.
+      </div>
+      <div class="transport-box">
+        <div class="route">Takayama → Azumi (vallée Matsumoto)</div>
+        <div class="detail-line">Voiture — Route 158 — ~80 km, ~1h30 (route panoramique via Hirayu)</div>
+        <div class="detail-line">Traversée des Alpes Japonaises · Vue sur les sommets enneigés</div>
+      </div>
+      <div class="visit-section">
+        <h4>🏔 Matin — Avant départ (si pas fait le 13)</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">8h30–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Hida Folk Village</strong> — 30 maisons gasshō-zukuri · 700¥ · sans réservation<em><a href="https://www.hidanosato-tpc.jp/en/" target="_blank">hidanosato-tpc.jp</a> · 8h30–17h</em><div class="vl-tags"><span class="tag tag-temple">Culture Edo</span></div></div></li>
+          <li><span class="vl-time">10h</span><span class="vl-dot"></span><div class="vl-content"><strong>Marché matinal Jinya-mae</strong> (7h–12h) — légumes, miso, mitarashi dango grillé<div class="vl-tags"><span class="tag tag-matcha">Marché local</span></div></div></li>
+        </ul>
+        <h4>🏯 Après-midi — Matsumoto (optionnel si hôtel proche)</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Château de Matsumoto</strong> — surnommé "Château Corbeau", un des plus beaux du Japon<em>700¥ · <a href="https://www.matsumoto-castle.jp/en/" target="_blank">matsumoto-castle.jp</a> · Si l'hôtel est à moins de 45 min de Matsumoto</em><div class="vl-tags"><span class="tag tag-temple">Château national</span></div></div></li>
+          <li><span class="vl-time">17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Nakamachi-dori</strong> — rue de kura (entrepôts noirs et blancs), cafés et artisanat<div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J15 SHIRAKAWA-GO -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">15</div>
+      <div class="day-title-block">
+        <div class="day-title">Azumi → Gokayama → Shirakawa-go UNESCO</div>
+        <div class="day-sub">Jeudi 15 mai · Hôtel 4 · Hatogaya 318-1, Shirakawa-go</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 4 — Shirakawa-go (dans le village UNESCO !)</strong>
+          318-1 Hatogaya, Shirakawa, Ono District, Gifu · 1 nuit
+          <a href="https://maps.google.com/?q=318-1+Hatogaya+Shirakawa+Ono+Gifu" target="_blank">📍 Google Maps</a> · Dormir dans le village classé — expérience rare
+        </div>
+      </div>
+      <div class="transport-box">
+        <div class="route">Azumi → Gokayama → Shirakawa-go</div>
+        <div class="detail-line">Voiture — via Hirayu → Route 471 → Route 156 — ~100 km, ~2h</div>
+        <div class="detail-line">Passer par Gokayama d'abord (en chemin, direction nord)</div>
+      </div>
+      <div class="visit-section">
+        <h4>🏡 Matin — Gokayama (villages secrets)</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ainokura</strong> — plus petit et plus authentique que Shirakawa-go<em>Parking payant ~500¥ · Aucune réservation · <a href="https://www.gokayama.jp/en/" target="_blank">gokayama.jp</a></em><div class="vl-tags"><span class="tag tag-unesco">UNESCO</span></div></div></li>
+          <li><span class="vl-time">11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Suganuma</strong> — encore plus discret, cluster de 9 maisons gasshō<div class="vl-tags"><span class="tag tag-nature">Authentique</span></div></div></li>
+        </ul>
+        <h4>🏚 Après-midi — Shirakawa-go</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h–15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ogimachi</strong> — village principal, maisons gasshō-zukuri classées<em>Gratuit se promener · Wada-ke intérieur 300¥</em><div class="vl-tags"><span class="tag tag-unesco">UNESCO</span><span class="tag tag-temple">Architecture</span></div></div></li>
+          <li><span class="vl-time">15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Point de vue Shiroyama</strong> — 10 min de montée, vue panoramique sur le village et les toits de chaume<div class="vl-tags"><span class="tag tag-nature">Vue</span></div></div></li>
+          <li><span class="vl-time">17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Coucher de soleil sur les toits</strong> — la magie se produit quand la lumière dorée frappe les chaumières<div class="vl-tags"><span class="tag tag-nature">Doré</span></div></div></li>
+          <li><span class="vl-time">19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner dans le village</strong> — cuisine montagnarde locale, potée hida, sake local</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J16 NOTO -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">16</div>
+      <div class="day-title-block">
+        <div class="day-title">Shirakawa-go → Wajima → Notojima</div>
+        <div class="day-sub">Vendredi 16 mai · Hôtel 5 · HaNaMi, Notojima</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 5 — Notojima Guesthouse HaNaMi ⭐ 4,7/5</strong>
+          128-81-2 Notojima Kōdamachi, Nanao, Ishikawa 926-0211 · 1 nuit
+          <a href="https://www.hanaminotojima.com/" target="_blank">🌐 hanaminotojima.com</a> · <a href="https://maps.google.com/?q=128-81-2+Notojima+Kodamachi+Nanao+Ishikawa" target="_blank">📍 Google Maps</a> · Vue sur baie + ciel étoilé exceptionnel · parking à 100m
+        </div>
+      </div>
+      <div class="transport-box">
+        <div class="route">Shirakawa-go → Wajima → Notojima</div>
+        <div class="detail-line">Voiture — Autoroute Noto + Route 249 côtière — ~200 km, ~3h30</div>
+        <div class="detail-line">Wajima est un détour nord (~45 min depuis l'autoroute Noto) · En vaut la peine</div>
+      </div>
+      <div class="visit-section">
+        <h4>🌊 Matinée — Route côte Noto Kongo</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">8h</span><span class="vl-dot"></span><div class="vl-content"><strong>Départ Shirakawa-go</strong> → autoroute Noto direction nord</div></li>
+          <li><span class="vl-time">11h–12h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Wajima Morning Market (朝市)</strong> — légumes, fruits de mer séchés, laque wajima<em>Ouvert 8h–12h · <a href="http://asaichi.info/" target="_blank">asaichi.info</a> · Marché fermé mer. & jours fériés spéciaux</em><div class="vl-tags"><span class="tag tag-matcha">Marché</span></div></div></li>
+          <li><span class="vl-time">12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Laque Wajima</strong> — artisanat millénaire, acheter un bol ou baguettes lacquées en souvenir</div></li>
+        </ul>
+        <h4>🌾 Après-midi — Route panoramique</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Shiroyone Senmaida</strong> — 1 004 rizières en terrasses qui plongent dans la mer<em>Gratuit · Vue unique au monde · Séquoia illumé certains soirs</em><div class="vl-tags"><span class="tag tag-nature">Rizières</span></div></div></li>
+          <li><span class="vl-time">15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ganmon</strong> — arche creusée par la mer dans la falaise de la côte Noto Kongo<div class="vl-tags"><span class="tag tag-nature">Côte</span></div></div></li>
+          <li><span class="vl-time">16h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Arrivée Notojima HaNaMi</strong> — s'installer, profiter de la vue sur la baie au coucher du soleil</div></li>
+          <li><span class="vl-time">Nuit</span><span class="vl-dot"></span><div class="vl-content"><strong>Ciel étoilé depuis l'île</strong> — Notojima est éloignée des lumières urbaines, conditions astronomiques exceptionnelles<div class="vl-tags"><span class="tag tag-nature">Étoiles</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J17 KANAZAWA -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">17</div>
+      <div class="day-title-block">
+        <div class="day-title">Notojima → Kanazawa — La Kyoto de la mer</div>
+        <div class="day-sub">Samedi 17 mai · Hôtel 6 · Tokyu Stay Kanazawa ⭐ 4,5/5</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏨</span>
+        <div class="ha-text">
+          <strong>Hôtel 6 — Tokyu Stay Kanazawa (excellent hôtel, machine à laver en chambre !)</strong>
+          4-50 Minamicho, Kanazawa, Ishikawa 920-0919 · 1 nuit
+          <a href="https://www.tokyustay.co.jp/hotel/KZ/" target="_blank">🌐 tokyustay.co.jp</a> · <a href="https://maps.google.com/?q=4-50+Minamicho+Kanazawa+Ishikawa" target="_blank">📍 Google Maps</a> · Kenroku-en à 15 min à pied · Omicho Market à 5 min
+        </div>
+      </div>
+      <div class="transport-box">
+        <div class="route">Notojima → Kanazawa</div>
+        <div class="detail-line">Voiture — Pont Notojima → Nanao → Autoroute Noto — ~60 km, ~1h30</div>
+        <div class="detail-line">Parking hôtel ou parking Kanazawa Station (~500¥/h en centre)</div>
+      </div>
+      <div class="visit-section">
+        <h4>🐟 Option matin — Aquarium Notojima (en chemin)</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h–11h</span><span class="vl-dot"></span><div class="vl-content"><strong>Aquarium de Notojima</strong> ⭐ 4,4/5 — requin baleine, loutre, impressionnant<em>900¥ (~6€) · 9h–16h30 · <a href="http://www.notoaqua.jp/" target="_blank">notoaqua.jp</a> · Directement sur la route vers Kanazawa</em><div class="vl-tags"><span class="tag tag-nature">Optionnel</span></div></div></li>
+        </ul>
+        <h4>🌺 Matin — Kenroku-en</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">12h–14h</span><span class="vl-dot"></span><div class="vl-content"><strong>Kenroku-en</strong> — un des 3 plus beaux jardins du Japon, azalées en mai<em>320¥ (~2€) · Ouverture 7h · <a href="https://kenrokuen.or.jp/en/" target="_blank">kenrokuen.or.jp</a></em><div class="vl-tags"><span class="tag tag-nature">Jardins</span><span class="tag tag-matcha">Pavillon thé</span></div></div></li>
+        </ul>
+        <h4>🏯 Après-midi</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–15h</span><span class="vl-dot"></span><div class="vl-content"><strong>Château de Kanazawa</strong> — murs blancs, architecture Maeda<div class="vl-tags"><span class="tag tag-temple">Château</span></div></div></li>
+          <li><span class="vl-time">15h–15h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Omicho Market</strong> — crabes, oursins, déjeuner kaisen-don 2 000¥<div class="vl-tags"><span class="tag tag-matcha">Fruits de mer</span></div></div></li>
+          <li><span class="vl-time">16h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Higashi Chaya</strong> — quartier geisha, café Kaikaro ou Shima (700¥), feuilles d'or<em>Matcha à la feuille d'or : <strong>Kanazawa spécialité</strong></em><div class="vl-tags"><span class="tag tag-matcha">Matcha or</span><span class="tag tag-temple">Geisha</span></div></div></li>
+          <li><span class="vl-time">18h30</span><span class="vl-dot"></span><div class="vl-content"><strong>21st Century Museum</strong> — architecture circulaire, collections gratuites<em>Payant pour expos temporaires ~1 600¥ (~10€) · Gratuit pour le bâtiment et cour intérieure</em></div></li>
+          <li><span class="vl-time">20h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner cuisine Kaga</strong> — kaiseki local ou izakaya avec saké de Noto</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- J18 RETOUR KYOTO -->
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">18</div>
+      <div class="day-title-block">
+        <div class="day-title">Kanazawa → Kyoto — Restitution voiture</div>
+        <div class="day-sub">Dimanche 18 mai · Fin du road trip</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Kanazawa → Kyoto</div>
+        <div class="detail-line">Voiture — Autoroute Hokuriku E8 — ~190 km, ~2h30</div>
+        <div class="detail-line">Péage estimé : ~2 400¥ (~15€) (ETC) · Départ recommandé 7h30 pour restituer avant 12h</div>
+        <div class="detail-line">Alternative : Shinkansen Kagayaki Kanazawa → Kyoto ~1h <span class="badge-jr">JR Pass ✓</span></div>
+      </div>
+      <div class="tip-box">💡 <strong>Restitution voiture :</strong> Vérifier l'état avec l'agent, garder les reçus de péages. Rendre plein d'essence. La plupart des agences ont un formulaire de retour en anglais.</div>
+      <div class="visit-section">
+        <h4>🏛 Après-midi libre à Kyoto</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Daitoku-ji</strong> — complexe zen de 24 sous-temples, calme absolu<div class="vl-tags"><span class="tag tag-temple">Zen</span></div></div></li>
+          <li><span class="vl-time">14h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Nishiki-dori</strong> — shopping souvenirs last minute<div class="vl-tags"><span class="tag tag-matcha">Souvenirs</span></div></div></li>
+          <li><span class="vl-time">20h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner d'adieu à Kyoto</strong> — Ponto-cho ou restaurant kaiseki réservé</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  MONT FUJI / KAWAGUCHIKO  19 MAI                            -->
+<!-- ============================================================ -->
+<section class="city-section" id="fuji">
+  <div class="city-header">
+    <div class="city-kanji">富士</div>
+    <div class="city-info">
+      <h2>Mont Fuji & Kawaguchiko</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">18 – 19 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Ryokan Kawaguchiko</span>
+        <span class="city-badge badge-transport">Kyoto → Kawaguchiko</span>
+      </div>
+    </div>
+  </div>
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">18</div>
+      <div class="day-title-block">
+        <div class="day-title">Kyoto → Kawaguchiko — Ryokan & Onsen vue Fuji</div>
+        <div class="day-sub">Dimanche 18 mai soir · Nuit ryokan · Dîner kaiseki</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="hotel-address">
+        <span class="ha-icon">🏕</span>
+        <div class="ha-text">
+          <strong>Hôtel Kawaguchiko — Mount Fuji Panorama Glamping ⭐ 4,5/5</strong>
+          4329-1 Funatsu, Fujikawaguchiko, Yamanashi 401-0301 · 1 nuit (18→19 mai)
+          <a href="https://maps.google.com/?q=4329-1+Funatsu+Fujikawaguchiko+Yamanashi" target="_blank">📍 Google Maps</a> · Vue 180° sur le Fuji depuis la colline "miharashi no oka" · Dôme imperial + cabines avec cuisine, clim, WiFi, projecteur · Sauna + barbecue disponibles
+        </div>
+      </div>
+      <div class="tip-box">
+        ⛺ <strong>C'est du glamping haut de gamme</strong>, pas un ryokan traditionnel — mais la vue sur le Fuji est exceptionnelle. À 5 min à pied du lac et des restaurants. Terrasse d'observation pour le coucher de soleil et le lever du Fuji.<br>
+        💡 La nuit en dome/cabine est très différente du kaiseki ryokan — pensez à réserver les repas séparément (restaurants au bord du lac à 5 min à pied).
+      </div>
+      <div class="transport-box">
+        <div class="route">Kyoto → Kawaguchiko</div>
+        <div class="detail-line"><strong>Étape 1 :</strong> Shinkansen Kanazawa → Tokyo (~2h30) <span class="badge-jr">JR Pass ✓</span></div>
+        <div class="detail-line"><strong>Étape 2 :</strong> Bus Expressway Shinjuku → Kawaguchiko (~2h, ~2 000¥ / ~13€) <span class="badge-nonjr">Non JR</span></div>
+        <div class="detail-line">Ou : Shinkansen Shinkansen Kyoto → Mishima (~55 min) + Bus Mishima → Kawaguchiko (~60 min)</div>
+        <div class="detail-line">💡 Rendre la voiture à Kyoto le matin, prendre le Shinkansen l'après-midi · Arrivée Kawaguchiko ~17h–18h</div>
+      </div>
+      <div class="visit-section">
+        <h4>🌆 Arrivée soirée 18 mai</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">17h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Rive nord du lac</strong> — vue classique Fuji-ko avec wisteria (glycine) en mai, coucher de soleil<div class="vl-tags"><span class="tag tag-nature">Fuji coucher</span></div></div></li>
+          <li><span class="vl-time">19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Check-in ryokan</strong> — enfiler le yukata, onsen en plein air (rotenburo) vue Fuji en soirée<div class="vl-tags"><span class="tag tag-onsen">Rotenburo</span></div></div></li>
+          <li><span class="vl-time">20h</span><span class="vl-dot"></span><div class="vl-content"><strong>Dîner kaiseki en chambre</strong> — 12–14 plats, présentation artistique<div class="vl-tags"><span class="tag tag-matcha">Kaiseki</span></div></div></li>
+        </ul>
+        <h4>🌅 Matin 19 mai — Avant départ</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">5h–7h</span><span class="vl-dot"></span><div class="vl-content"><strong>Lever du soleil sur le Fuji</strong> — depuis le jardin ou la rive nord du lac<em>Le Fuji se dégage souvent le matin tôt en mai</em><div class="vl-tags"><span class="tag tag-nature">Fuji au lever</span></div></div></li>
+          <li><span class="vl-time">7h–9h</span><span class="vl-dot"></span><div class="vl-content"><strong>Petit-déjeuner ryokan</strong> (inclus) + Chureito Pagoda si énergie<em>400 marches, vue iconique pagode + Fuji — 20 min depuis le lac en voiture</em><div class="vl-tags"><span class="tag tag-temple">Pagode</span></div></div></li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  TOKYO II  19–23 MAI                                        -->
+<!-- ============================================================ -->
+<section class="city-section" id="tokyo2">
+  <div class="city-header">
+    <div class="city-kanji">東京</div>
+    <div class="city-info">
+      <h2>Tokyo — Retour & Derniers jours</h2>
+      <div class="city-meta">
+        <span class="city-badge badge-dates">19 – 23 Mai</span>
+        <span class="city-badge badge-hotel">🏨 Tokyo (hôtel à préciser)</span>
+        <span class="city-badge badge-transport">Bus Fujikyu → Shinjuku · 19 soir</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hotel-address">
+    <span class="ha-icon">🏨</span>
+    <div class="ha-text">
+      <strong>KIN HOTEL ⭐ 4,3/5 — Tokyo II (19 au 23 mai · 4 nuits)</strong>
+      2-3-2 Matsugaya, Taito-ku, Tokyo 111-0036 · Quartier Asakusa
+      <a href="https://maps.google.com/?cid=9596196965064286260" target="_blank">📍 Google Maps</a> · Onsen rooftop en plein air · 5–10 min à pied de Senso-ji · Entre Asakusa et Ueno · Vue Tokyo Skytree depuis certaines chambres · ☎ +81 3-5830-6081
+    </div>
+  </div>
+  <div class="tip-box">
+    🗺 <strong>Position idéale pour finir le voyage</strong> — vous retrouvez Asakusa, à 5 min à pied de Senso-ji et Kappabashi (rue des ustensiles de cuisine, excellent pour les souvenirs). Ueno est à 15 min à pied. Métro Iriya Line à ~8 min à pied.<br>
+    ♨ <strong>Onsen rooftop</strong> — bain en plein air en terrasse au cœur de Tokyo, avec vue sur la ville. Parfait pour décompresser après le road trip.
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">19</div>
+      <div class="day-title-block">
+        <div class="day-title">Kawaguchiko → Tokyo · Soir arrivée</div>
+        <div class="day-sub">Lundi 19 mai · Bus Fujikyu · Installation Tokyo</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Kawaguchiko → Tokyo (Shinjuku)</div>
+        <div class="detail-line">Bus Fujikyu direct depuis <strong>Kawaguchiko Station</strong> → Shinjuku Bus Terminal — 2h <span class="badge-nonjr">Non JR · ~2 000¥ / ~13€</span></div>
+        <div class="detail-line">Départs toutes les 30 min · Réservation recommandée : <a href="https://bus.fujikyu.co.jp/en/" target="_blank">bus.fujikyu.co.jp</a></div>
+        <div class="detail-line">Départ recommandé : 14h ou 15h depuis Kawaguchiko → Shinjuku 16h–17h</div>
+      </div>
+      <div class="visit-section">
+        <h4>🌄 Matin 19 mai — Kawaguchiko</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Balade libre autour du lac</strong> — vélo (location ~1 500¥/2h / ~10€), Oishi Park, rive est<div class="vl-tags"><span class="tag tag-nature">Lac Kawaguchi</span></div></div></li>
+          <li><span class="vl-time">12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Déjeuner local</strong> — hōtō (pâtes larges miso Yamanashi), spécialité régionale</div></li>
+          <li><span class="vl-time">14h</span><span class="vl-dot"></span><div class="vl-content"><strong>Bus vers Tokyo</strong> — départ Kawaguchiko Station → Shinjuku (~2h)</div></li>
+        </ul>
+        <h4>🏙 Soir — Arrivée Tokyo</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">16h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Check-in hôtel Tokyo + repos</strong> — soirée tranquille après le road trip<div class="vl-tags"><span class="tag tag-free">Repos mérité</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">20</div>
+      <div class="day-title-block">
+        <div class="day-title">Ikebukuro · Nakameguro · Roppongi</div>
+        <div class="day-sub">Mardi 20 mai · One Piece & vintage haut de gamme</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="visit-section">
+        <h4>🛒 Matin — Ikebukuro</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Animate Ikebukuro</strong> (siège national, 8 étages) — LE magasin de référence au Japon<div class="vl-tags"><span class="tag tag-op">One Piece</span></div></div></li>
+          <li><span class="vl-time">9h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Jump Shop Ikebukuro</strong> — dans Sunshine City</div></li>
+          <li><span class="vl-time">9h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Otome Road</strong> — manga, doujinshi, figurines rares</div></li>
+        </ul>
+        <h4>🌸 Après-midi — Nakameguro</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">14h–18h</span><span class="vl-dot"></span><div class="vl-content"><strong>Ragtag Nakameguro</strong> — seconde main haut de gamme, pièces rares<div class="vl-tags"><span class="tag tag-vintage">Vintage</span><span class="tag tag-vintage">Sacs</span></div></div></li>
+          <li><span class="vl-time">16h</span><span class="vl-dot"></span><div class="vl-content"><strong>Onibus Coffee / Fuglen Tokyo</strong> — cafés matcha et espresso de qualité<div class="vl-tags"><span class="tag tag-matcha">Café</span></div></div></li>
+        </ul>
+        <h4>🎨 Soir — Roppongi</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">18h30</span><span class="vl-dot"></span><div class="vl-content"><strong>Mori Art Museum</strong> (53e étage Roppongi Hills) — vue nocturne + art contemporain<em>2 000¥ · Tokyo City View inclus · <a href="https://www.mori.art.museum/en/" target="_blank">mori.art.museum</a></em></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">21</div>
+      <div class="day-title-block">
+        <div class="day-title">Yanaka · Koenji · Derniers achats</div>
+        <div class="day-sub">Mercredi 21 mai · Tokyo ancien & vintage rock</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="visit-section">
+        <h4>🏘 Matin — Yanaka</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">9h–12h</span><span class="vl-dot"></span><div class="vl-content"><strong>Yanaka Ginza</strong> — shopping street de quartier, artisans, shitamachi (vieux Tokyo)<div class="vl-tags"><span class="tag tag-temple">Authentique</span></div></div></li>
+          <li><span class="vl-time">10h</span><span class="vl-dot"></span><div class="vl-content"><strong>Yanaka Coffee</strong> — matcha dans ce quartier hors du temps<div class="vl-tags"><span class="tag tag-matcha">Matcha</span></div></div></li>
+        </ul>
+        <h4>🧥 Après-midi — Koenji</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">13h–17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Opal · Vinyls · Haight & Ashbury</strong> — vintage rock/workwear, maroquinerie<em>Koenji : style plus underground que Shimokitazawa</em><div class="vl-tags"><span class="tag tag-vintage">Vintage rock</span><span class="tag tag-vintage">Sacs</span></div></div></li>
+          <li><span class="vl-time">17h</span><span class="vl-dot"></span><div class="vl-content"><strong>Nakano Broadway</strong> (si temps) — vintage pop/kawaii, figurines rares<div class="vl-tags"><span class="tag tag-op">One Piece rare</span></div></div></li>
+        </ul>
+        <h4>🥂 Soir — Dîner d'adieu</h4>
+        <ul class="visit-list">
+          <li><span class="vl-time">19h</span><span class="vl-dot"></span><div class="vl-content"><strong>Restaurant mémorable</strong> — sushi omakase, wagyu yakiniku, ou teppanyaki<em>Réserver à l'avance · Budget 10 000–20 000¥ (~125€)/pers</em></div></li>
+          <li><span class="vl-time">22h</span><span class="vl-dot"></span><div class="vl-content"><strong>Konbini run nocturne</strong> — acheter toutes les spécialités 7-Eleven à ramener<div class="vl-tags"><span class="tag tag-matcha">Matcha snacks</span></div></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">22</div>
+      <div class="day-title-block">
+        <div class="day-title">Shopping libre</div>
+        <div class="day-sub">Jeudi 22 mai · Journée bonus</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Tokyo → Narita Airport</div>
+        <div class="detail-line">N'EX depuis Shinjuku ou Tokyo Station — 60–80 min <span class="badge-jr">JR Pass ✓</span></div>
+        <div class="detail-line">Ou Limousine Bus depuis hôtel — ~90 min, ~3 100¥ (~19€)</div>
+        <div class="detail-line">⚠ Arriver <strong>3h avant</strong> le vol international minimum</div>
+      </div>
+      <div class="tip-box">💡 <strong>Tax Refund :</strong> dernier passage au Duty Free après le contrôle passeport pour récupérer la TVA (présenter tous les reçus Tax Free du séjour).<br>💡 <strong>Bagages lourds :</strong> envoyer une valise par <strong>Takuhaibin</strong> depuis le konbini/hôtel la veille (2 000–3 000¥ (~19€)).<br>💡 <strong>Suica :</strong> vider et rembourser à l'aéroport (guichet JR, 210¥ (~1,30€) de frais de gestion).</div>
+    </div>
+  </div>
+</section>
+  <div class="day-card" onclick="toggleDay(this)">
+    <div class="day-header">
+      <div class="day-num">23</div>
+      <div class="day-title-block">
+        <div class="day-title">Départ → Narita</div>
+        <div class="day-sub">Vendredi 23 mai · 日本、またね !</div>
+      </div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="transport-box">
+        <div class="route">Tokyo → Narita Airport</div>
+        <div class="detail-line">N'EX depuis Shinjuku ou Tokyo Station — 60–80 min <span class="badge-jr">JR Pass ✓</span></div>
+        <div class="detail-line">Ou Limousine Bus depuis hôtel — ~90 min, ~3 100¥ / ~19€ <span class="badge-nonjr">Non JR</span></div>
+        <div class="detail-line">⚠ Arriver <strong>3h avant</strong> le vol international minimum</div>
+      </div>
+      <div class="tip-box">💡 <strong>Tax Refund :</strong> guichet Duty Free après contrôle passeport (reçus Tax Free du séjour).<br>💡 <strong>Suica :</strong> vider et rembourser au guichet JR à l'aéroport (210¥ / ~1€ de frais).<br>💡 <strong>Bagages lourds :</strong> Takuhaibin depuis konbini la veille (~2 000¥ / ~13€).</div>
+    </div>
+  </div>
+
+<!-- ============================================================ -->
+<!--  TRANSPORTS CLÉS                                            -->
+<!-- ============================================================ -->
+<section class="transport-overview" id="transports">
+  <div class="section-label">RÉSUMÉ</div>
+  <h2>Tous les transports clés</h2>
+  <div class="tl-list">
+
+    <!-- 1. Narita → Asakusa -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">✈️</div>
+        <div class="tl-main">
+          <div class="tl-route">Narita → Asakusa</div>
+          <div class="tl-summary">2 mai · Limousine Bus · ~90 min · ~17€</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-notjr">Non JR</span><span class="tl-badge tb-bus">Bus</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Option recommandée</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Trajet</span><span class="tl-val"><strong>Limousine Bus</strong> Narita → Asakusa direct</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~90 min</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~2 800¥ (~17€) · Non JR Pass</span></div>
+          <div class="tl-row"><span class="tl-label">Départ</span><span class="tl-val">Terminal 1 & 2 — comptoir Limousine Bus (Arrivées, 1F)</span></div>
+          <div class="tl-row"><span class="tl-label">Arrivée</span><span class="tl-val">Asakusa Station (dépôt bagages possible)</span></div>
+        </div>
+        <div class="tl-section-title">Alternative JR Pass</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Trajet</span><span class="tl-val">N'EX → Shinjuku (~60 min) + Ginza Line → Asakusa (~30 min)</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~3 070¥ (~19€) · <strong>JR Pass</strong> couvre le N'EX</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://webservice.limousinebus.co.jp/web/en/" target="_blank">🎟 Réserver Limousine Bus</a>
+          <a class="tl-resa-link secondary" href="https://www.narita-airport.jp/en/access/limousine/" target="_blank">📋 Horaires &amp; arrêts</a>
+        </div>
+        <div class="tl-tip">💡 À faire à l'arrivée avant de prendre le bus : valider le <strong>JR Pass</strong> au guichet JR Exchange Office, retirer du cash au 7-Bank ATM, récupérer la SIM data.</div>
+      </div>
+    </div>
+
+    <!-- 2. Tokyo → Osaka -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🚅</div>
+        <div class="tl-main">
+          <div class="tl-route">Tokyo → Osaka (Shin-Osaka)</div>
+          <div class="tl-summary">6 mai · Shinkansen Nozomi · 2h30 · JR Pass ✓</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-jr">JR Pass ✓</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Shinkansen Nozomi</strong> (le plus rapide)</span></div>
+          <div class="tl-row"><span class="tl-label">Départ</span><span class="tl-val">Tokyo Station ou Shinagawa · Quais 14–19</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">2h30</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~13 870¥ (~87€) sans pass · <strong>Inclus JR Pass</strong></span></div>
+          <div class="tl-row"><span class="tl-label">Siège</span><span class="tl-val">Réserver gratuitement au guichet "Seat Reservation" avec le JR Pass — obligatoire</span></div>
+          <div class="tl-row"><span class="tl-label">Fuji</span><span class="tl-val">Vue sur le Mont Fuji à droite entre Shin-Fuji et Mishima (~45 min après Tokyo) · S'asseoir côté fenêtre gauche (sens de marche)</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.jrpass.com/bullet-trains/tokyo-to-osaka" target="_blank">📋 Infos Nozomi Tokyo–Osaka</a>
+          <a class="tl-resa-link secondary" href="https://www.japan-guide.com/e/e2018.html" target="_blank">🗺 Guide Shinkansen</a>
+        </div>
+        <div class="tl-tip">💡 Acheter un <strong>ekiben</strong> (bento de gare) à Tokyo Station avant de monter — tradition du Shinkansen.</div>
+      </div>
+    </div>
+
+    <!-- 3. Osaka → Nara -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🦌</div>
+        <div class="tl-main">
+          <div class="tl-route">Osaka → Nara</div>
+          <div class="tl-summary">7 mai · Kintetsu Nara Line · 45 min · ~4€</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-notjr">Kintetsu non JR</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Option recommandée (Kintetsu)</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Kintetsu Nara Line</strong> Express depuis <strong>Osaka Namba Station</strong></span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">45 min · Direct, pas de changement</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~640¥ (~4€) · Non JR Pass · Payer avec Suica ou au guichet</span></div>
+          <div class="tl-row"><span class="tl-label">Arrivée</span><span class="tl-val">Kintetsu-Nara Station — plus proche du parc aux cerfs que JR Nara</span></div>
+        </div>
+        <div class="tl-section-title">Alternative JR Pass</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Trajet</span><span class="tl-val">JR Osaka → JR Nara via Yamatoji Line · ~60 min · JR Pass ✓</span></div>
+          <div class="tl-row"><span class="tl-label">Note</span><span class="tl-val">Arrivée à JR Nara Station, plus éloignée du centre</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.kintetsu.co.jp/foreign/english/index.html" target="_blank">📋 Site Kintetsu (horaires)</a>
+          <a class="tl-resa-link secondary" href="https://www.hyperdia.com" target="_blank">🔍 Hyperdia (itinéraires)</a>
+        </div>
+        <div class="tl-tip">💡 Acheter les billets au guichet ou aux distributeurs Kintetsu — interface disponible en anglais. Pas de réservation nécessaire.</div>
+      </div>
+    </div>
+
+    <!-- 4. Nara → Kyoto -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">⛩️</div>
+        <div class="tl-main">
+          <div class="tl-route">Nara → Kyoto</div>
+          <div class="tl-summary">8 mai · Kintetsu 35 min · ~5€ · ou JR Pass</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-notjr">Kintetsu</span><span class="tl-badge tb-jr">ou JR</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Option 1 — Kintetsu (plus rapide)</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Kintetsu Kyoto Line</strong> Express depuis Kintetsu-Nara Station</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">35 min (Express) à 45 min (omnibus)</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~760¥ (~5€) · Non JR Pass</span></div>
+          <div class="tl-row"><span class="tl-label">Arrivée</span><span class="tl-val">Kyoto Station</span></div>
+        </div>
+        <div class="tl-section-title">Option 2 — JR Pass</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Trajet</span><span class="tl-val">JR Nara → Kyoto via Yamatoji + Osaka Loop · ~70 min · JR Pass ✓</span></div>
+          <div class="tl-row"><span class="tl-label">Note</span><span class="tl-val">Plus long mais gratuit avec le pass</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.kintetsu.co.jp/foreign/english/index.html" target="_blank">📋 Kintetsu horaires</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Kyoto → Amanohashidate -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🚗</div>
+        <div class="tl-main">
+          <div class="tl-route">Kyoto → Amanohashidate</div>
+          <div class="tl-summary">11 mai · Départ road trip · Voiture · ~2h30</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-car">Voiture</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Itinéraire</span><span class="tl-val">Route 9 direction nord-ouest + Autoroute San'in Kinki · ~180 km</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~2h30 (sans arrêts)</span></div>
+          <div class="tl-row"><span class="tl-label">Péage</span><span class="tl-val">~1 800¥ (~11€) · ETC card recommandée</span></div>
+          <div class="tl-row"><span class="tl-label">Essence</span><span class="tl-val">Faire le plein à Kyoto avant départ · Stations Shell/Eneos sur la route</span></div>
+        </div>
+        <div class="tl-warn">⚠ <strong>Permis :</strong> permis français + traduction JAF obligatoire. Pas le permis international (non reconnu au Japon).</div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.nipponrentacar.co.jp/en/" target="_blank">🚗 Nippon Rent-a-Car</a>
+          <a class="tl-resa-link secondary" href="https://rent.toyota.co.jp/en/" target="_blank">🚗 Toyota Rent-a-Car</a>
+          <a class="tl-resa-link tertiary" href="https://assistmejapan.com/traduction-permis-de-conduire/" target="_blank">📄 Traduction permis JAF</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Hirayu → Kamikochi -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🏔️</div>
+        <div class="tl-main">
+          <div class="tl-route">Hirayu / Akandana → Kamikochi</div>
+          <div class="tl-summary">13 mai · Nohi Bus · 25 min · SANS réservation</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-bus">Nohi Bus</span><span class="tl-badge tb-notjr">Sans résa</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Compagnie</span><span class="tl-val"><strong>Nohi Bus</strong> · Ligne HO37 → K30</span></div>
+          <div class="tl-row"><span class="tl-label">Parking</span><span class="tl-val"><strong>Akandana Parking</strong> recommandé (600¥ / ~4€ · moins bondé que Hirayu) · 1 km avant Hirayu Bus Terminal</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~25 min depuis Hirayu · ~20 min depuis Akandana</span></div>
+          <div class="tl-row"><span class="tl-label">Fréquence</span><span class="tl-val">Toutes les 30 min</span></div>
+          <div class="tl-row"><span class="tl-label">Horaires</span><span class="tl-val">Premier départ <strong>6h30</strong> · Dernier retour Kamikochi → Hirayu <strong>17h30</strong></span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">1 400¥ A/R (~9€) · Valable 7 jours · Achat sur place le jour J</span></div>
+          <div class="tl-row"><span class="tl-label">Réservation</span><span class="tl-val"><strong>Non requise</strong> · Achat au guichet ou distributeur automatique · Arriver 15 min avant</span></div>
+          <div class="tl-row"><span class="tl-label">Paiement</span><span class="tl-val">Cash ou CB au comptoir Takayama Nohi Bus Center</span></div>
+          <div class="tl-row"><span class="tl-label">Tel</span><span class="tl-val">0577-32-1688 (9h–17h) · En cas de question</span></div>
+        </div>
+        <div class="tl-warn">⚠ <strong>Voitures personnelles INTERDITES à Kamikochi.</strong> Laisser la voiture à Akandana (recommandé) ou Hirayu. Bus obligatoire.</div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">📋 Horaires Nohi Bus (EN)</a>
+          <a class="tl-resa-link secondary" href="https://www.kamikochi.org/access/public" target="_blank">🌐 Kamikochi accès officiel</a>
+        </div>
+        <div class="tl-tip">💡 En mai (fonte des neiges) Kamikochi est splendide mais frais (~9°C). Prévoir une couche chaude même par beau temps.</div>
+      </div>
+    </div>
+
+    <!-- 7. Kanazawa → Kyoto -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🚗</div>
+        <div class="tl-main">
+          <div class="tl-route">Kanazawa → Kyoto (fin road trip)</div>
+          <div class="tl-summary">18 mai matin · Voiture ~2h30 · ou Shinkansen ~1h</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-car">Voiture</span><span class="tl-badge tb-jr">ou Shinkansen</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Option A — Voiture (restitution à Kyoto)</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Itinéraire</span><span class="tl-val">Autoroute Hokuriku E8 · ~190 km</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~2h30 · Départ recommandé 7h30 pour restituer avant 12h</span></div>
+          <div class="tl-row"><span class="tl-label">Péage</span><span class="tl-val">~2 400¥ (~15€) · ETC</span></div>
+          <div class="tl-row"><span class="tl-label">Essence</span><span class="tl-val">Faire le plein à Kanazawa · Rendre la voiture plein</span></div>
+        </div>
+        <div class="tl-section-title">Option B — Shinkansen (si nuit à Kanazawa plutôt)</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Shinkansen Kagayaki / Thunderbird</strong> Kanazawa → Kyoto</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~1h (Kagayaki direct) · JR Pass ✓</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.jrpass.com" target="_blank">📋 JR Pass — réservation siège</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Kyoto → Kawaguchiko -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🗻</div>
+        <div class="tl-main">
+          <div class="tl-route">Kyoto → Kawaguchiko</div>
+          <div class="tl-summary">18 mai soir · Shinkansen Kyoto→Mishima + Bus · ~2h total</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-notjr">Billet unité</span><span class="tl-badge tb-bus">Bus</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Étape 1 — Shinkansen</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Shinkansen Nozomi</strong> Kyoto → Mishima</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~55 min · ~5 500¥ (~34€)/pers</span></div>
+          <div class="tl-row"><span class="tl-label">Note</span><span class="tl-val">Pas de JR Pass — billet à l'unité · Réserver à l'avance</span></div>
+        </div>
+        <div class="tl-section-title">Étape 2 — Bus</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Bus</span><span class="tl-val"><strong>Bus Mishima → Kawaguchiko</strong></span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~60 min · ~2 000¥ (~13€)</span></div>
+          <div class="tl-row"><span class="tl-label">Réservation</span><span class="tl-val"><strong>Recommandée</strong> — peut se remplir en mai</span></div>
+          <div class="tl-row"><span class="tl-label">Total trajet</span><span class="tl-val">~2h · ~48€/pers · ~96€ pour deux</span></div>
+        </div>
+        <div class="tl-tip">💡 Rendre la voiture à Kyoto le matin du 18 mai, puis prendre le Shinkansen l'après-midi pour arriver à Kawaguchiko vers 17h–18h et profiter du coucher de soleil sur le Fuji.</div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://bus.fujikyu.co.jp/en/" target="_blank">🎟 Réserver Bus Fujikyu (Shinjuku→Kawaguchiko)</a>
+          <a class="tl-resa-link secondary" href="https://www.jrpass.com" target="_blank">📋 JR Pass — siège Shinkansen</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Kawaguchiko → Tokyo -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">🚌</div>
+        <div class="tl-main">
+          <div class="tl-route">Kawaguchiko → Tokyo (Shinjuku)</div>
+          <div class="tl-summary">19 mai · Bus Fujikyu · 2h · ~13€ · Réservation recommandée</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-bus">Fujikyu</span><span class="tl-badge tb-notjr">Non JR</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Compagnie</span><span class="tl-val"><strong>Fujikyu Highland Bus</strong></span></div>
+          <div class="tl-row"><span class="tl-label">Départ</span><span class="tl-val">Kawaguchiko Station · Départs toutes les 30 min</span></div>
+          <div class="tl-row"><span class="tl-label">Arrivée</span><span class="tl-val">Shinjuku Busta (4F, Shinjuku Station Sud) · Puis métro vers hôtel</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">~2h</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val">~2 000¥ (~13€) · Non JR Pass</span></div>
+          <div class="tl-row"><span class="tl-label">Réservation</span><span class="tl-val"><strong>Recommandée</strong> en ligne avant le départ (bus populaires en mai)</span></div>
+          <div class="tl-row"><span class="tl-label">Départ conseillé</span><span class="tl-val">Bus 14h ou 15h → arrivée Shinjuku 16h–17h</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://bus.fujikyu.co.jp/en/" target="_blank">🎟 Réserver Bus Fujikyu</a>
+          <a class="tl-resa-link secondary" href="https://www.highwaybus.com/gp/index" target="_blank">📋 Alternative Willer Express</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Tokyo → Narita -->
+    <div class="tl-card" onclick="toggleTl(this)">
+      <div class="tl-header">
+        <div class="tl-icon">✈️</div>
+        <div class="tl-main">
+          <div class="tl-route">Tokyo → Narita Airport</div>
+          <div class="tl-summary">23 mai · N'EX · 60–80 min · JR Pass ✓</div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-badges"><span class="tl-badge tb-jr">JR Pass ✓</span></div>
+          <div class="tl-toggle">▼</div>
+        </div>
+      </div>
+      <div class="tl-body">
+        <div class="tl-section-title">Option recommandée — N'EX</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Train</span><span class="tl-val"><strong>Narita Express (N'EX)</strong> depuis Shinjuku, Shibuya ou Tokyo Station</span></div>
+          <div class="tl-row"><span class="tl-label">Durée</span><span class="tl-val">60 min (depuis Tokyo) · 80 min (depuis Shinjuku)</span></div>
+          <div class="tl-row"><span class="tl-label">Prix</span><span class="tl-val"><strong>Inclus JR Pass</strong> · Réserver un siège gratuitement</span></div>
+          <div class="tl-row"><span class="tl-label">Conseil</span><span class="tl-val">Partir <strong>3h avant</strong> le vol · Déposer les bagages la veille si possible (Takuhaibin)</span></div>
+        </div>
+        <div class="tl-section-title">Alternative — Limousine Bus</div>
+        <div class="tl-rows">
+          <div class="tl-row"><span class="tl-label">Bus</span><span class="tl-val">Depuis votre hôtel Asakusa direct · ~90 min · ~3 100¥ (~19€) · Non JR Pass</span></div>
+        </div>
+        <div class="tl-resa-links">
+          <a class="tl-resa-link" href="https://www.jreast.co.jp/multi/en/nex/" target="_blank">📋 Infos N'EX JR East</a>
+          <a class="tl-resa-link secondary" href="https://webservice.limousinebus.co.jp/web/en/" target="_blank">🎟 Limousine Bus</a>
+        </div>
+        <div class="tl-tip">💡 Dernier rappel avant l'aéroport : rembourser la Suica au guichet JR (~210¥ de frais), récupérer la taxe (Tax Free Desk après contrôle passeport).</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  INFOS PRATIQUES                                            -->
+<!-- ============================================================ -->
+<section class="pratique-section" id="pratique">
+  <div class="section-label">GUIDE PRATIQUE</div>
+  <h2>Infos & Tips essentiels</h2>
+  <div class="pratique-grid">
+
+    <div class="pratique-card">
+      <h3>🚌 Bus Kamikochi — Synthèse</h3>
+      <ul>
+        <li><strong>Depuis Hirayu/Akandana (votre cas) :</strong> Nohi Bus, sans réservation, achat sur place le jour J</li>
+        <li>Premier bus : 6h30 · Toutes les 30 min · Dernier retour : 17h30</li>
+        <li>Tarif : 1 400¥ A/R (valable 7 jours)</li>
+        <li>Site : <a href="https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/" target="_blank">nouhibus.co.jp</a></li>
+        <li>Tel Nohi Bus : <strong>0577-32-1688</strong></li>
+        <li>Parking Akandana recommandé (moins bondé que Hirayu)</li>
+        <li><strong>Depuis Matsumoto/Azumi (Hôtel 3) :</strong> Réservation OBLIGATOIRE 2025</li>
+        <li>Alpico Bus : <a href="https://visit-nagano.alpico.co.jp/timetable/kamikochi-matsumoto" target="_blank">alpico.co.jp</a></li>
+        <li>Réservation : <a href="https://japanbusonline.com" target="_blank">japanbusonline.com</a> · S'ouvre 1 mois avant</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>💴 Argent & Budget</h3>
+      <ul>
+        <li>Budget moyen : 10 000–15 000¥/pers/jour (~63–94€, hors hôtel)</li>
+        <li>Cash toujours nécessaire — beaucoup d'endroits ruraux refusent les CB</li>
+        <li>ATM fiables : <strong>7-Bank (7-Eleven)</strong> ou Japan Post Bank</li>
+        <li>Tax Free : achats +5 000¥ dans même magasin, montrer le passeport</li>
+        <li>Taux indicatif : ~160¥ = 1€ (taux indicatif mai 2025)</li>
+        <li>Péages road trip total estimé : ~8 000–10 000¥ (~50–63€) (~63€)</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>🍵 Spots Matcha par étape</h3>
+      <ul>
+        <li><strong>Tokyo :</strong> IPPODO Tea Marunouchi · Matcha Stand Maruni (Harajuku) · Nana's Green Tea</li>
+        <li><strong>Kyoto :</strong> Ippodo Kyoto · Tsujiri · Saryo Tsujiri Gion · Ponto-cho cafés</li>
+        <li><strong>Nara :</strong> Nakatanidou (mochi frais) · Cha-en Maiko</li>
+        <li><strong>Takayama :</strong> Marchés matinaux · mitarashi dango grillé</li>
+        <li><strong>Kanazawa :</strong> Kenroku-en chashitsu · Matcha feuille d'or Higashi Chaya</li>
+        <li><strong>Partout :</strong> 7-Eleven matcha latte ~190¥ (~1,20€) (niveau correct)</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>🗺 One Piece — Tous les spots</h3>
+      <ul>
+        <li><strong>Jump Shop :</strong> Akihabara · Shinjuku (Takashimaya B1) · Ikebukuro (Sunshine City)</li>
+        <li><strong>Animate :</strong> Akihabara · Shinjuku · <strong>Ikebukuro (siège, 8 étages !)</strong> · Osaka Nipponbashi</li>
+        <li><strong>Yamashiroya :</strong> Ueno — 8 étages jouets, figurines exclusives</li>
+        <li><strong>Nakano Broadway :</strong> figurines rares, doujinshi</li>
+        <li>Arc en cours 2025 : Egghead arc</li>
+        <li>Meilleure période shopping : tôt le matin en semaine</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>👜 Vintage & Sacs</h3>
+      <ul>
+        <li><strong>Shimokitazawa :</strong> Flamingo · Ragtag · Treasure Factory — <em>LE quartier</em></li>
+        <li><strong>Harajuku :</strong> Kinji · Chicago · Flamingo · Cat Street</li>
+        <li><strong>Koenji :</strong> rock/workwear, plus underground</li>
+        <li><strong>Nakameguro :</strong> Ragtag haut de gamme</li>
+        <li>Aller en semaine dès l'ouverture (10h) pour les meilleures pièces</li>
+        <li>Budget sac vintage : 3 000–30 000¥</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>♨ Onsen — Étiquette & Spots</h3>
+      <ul>
+        <li><strong>Road trip :</strong> Hirayu no Yu (750¥) · Onsen Shirakawa-go · Kanazawa Higashi Chaya</li>
+        <li><strong>Kawaguchiko :</strong> Rotenburo avec vue Fuji au ryokan</li>
+        <li>Se laver entièrement AVANT d'entrer dans le bain commun</li>
+        <li>Pas de maillot de bain (nu obligatoire en traditionnel)</li>
+        <li>Tatouages : souvent interdits — demander avant</li>
+        <li>Boire de l'eau avant/après : les minéraux fatiguent</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>🚗 Conduite au Japon</h3>
+      <ul>
+        <li>On roule à <strong>gauche</strong> — volant à droite</li>
+        <li><strong>⚠ Permis :</strong> le permis international français n'est PAS valable au Japon. Il faut votre permis français + une <strong>traduction officielle JAF</strong></li>
+        <li>Obtenir la traduction avant départ via <a href="https://assistmejapan.com/traduction-permis-de-conduire/" target="_blank">assistmejapan.com</a> ou <a href="https://www.japan-experience.com/fr/transports/traduction-permis-de-conduire" target="_blank">japan-experience.com</a> (~60–70€, délai ~12 jours)</li>
+        <li>Ou sur place au Japon via le site JAF (4 000¥ / ~25€, impression au konbini) — mais à faire dès le 2–3 mai à Tokyo avant de prendre la voiture le 11</li>
+        <li>Alcool : tolérance 0 (zéro) — contrôles fréquents</li>
+        <li>Vitesse : 60 km/h ville, 80 nationale, 100 autoroute</li>
+        <li>GPS : télécharger Google Maps offline pour chaque préfecture</li>
+        <li>ETC card : fournie à l'agence, indispensable (files dédiées sans arrêt)</li>
+        <li>Parking urbain : chercher "P" sur Google Maps, ~500¥/h</li>
+        <li><strong>Kamikochi : voitures INTERDITES</strong> — parking Akandana obligatoire</li>
+      </ul>
+    </div>
+
+    <div class="pratique-card">
+      <h3>🎌 Étiquette japonaise</h3>
+      <ul>
+        <li>Ne pas manger en marchant (sauf marchés/festivals)</li>
+        <li>Enlever les chaussures avant d'entrer dans ryokans/maisons</li>
+        <li>Parler doucement dans les transports</li>
+        <li>File d'attente : toujours respectée, jamais esquivée</li>
+        <li>Pourboire : <strong>INTERDIT</strong> au Japon (offense potentielle)</li>
+        <li>"Sumimasen" (すみません) = excusez-moi — mot magique universel</li>
+        <li>Pas de poubelles en rue : garder déchets jusqu'au konbini</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+</main>
+
+
+<!-- ============================================================ -->
+<!--  BAGAGES — LISTE PERSONNALISÉE                              -->
+<!-- ============================================================ -->
+<section class="bagages-section" id="bagages">
+  <div class="section-label">PRÉPARATION</div>
+  <h2>🧳 Listes de bagages — Léona & Benjamin</h2>
+  <p class="bagages-intro">Cochez chaque item au fur et à mesure que vous le préparez. La progression se sauvegarde dans votre navigateur. Tout est calibré pour votre programme : randonnées à Kamikochi, onsen, Golden Week à Tokyo, road trip 7 jours et glamping Fuji.</p>
+
+  <div class="bagages-grid">
+
+    <!-- LÉONA -->
+    <div class="bagage-col" id="col-leona">
+      <div class="bagage-col-header">
+        <span class="bc-icon">👜</span>
+        <div>
+          <h3>Léona</h3>
+          <div class="bc-sub">1 sac cabine + 1 sac à dos de randonnée</div>
+        </div>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>📋 Documents & Essentiel</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l1')"><div class="check-box"></div><span class="check-label"><strong>Passeport</strong> <em>Valide 6 mois après le 23 mai</em></span><span class="check-tag ct-important">Urgent</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l2')"><div class="check-box"></div><span class="check-label"><strong>Permis de conduire français</strong> <em>+ traduction JAF (à commander sur assistmejapan.com)</em></span><span class="check-tag ct-important">Urgent</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l3')"><div class="check-box"></div><span class="check-label"><strong>Carte bancaire</strong> <em>Visa/Mastercard sans frais de change (Revolut, Wise)</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l4')"><div class="check-box"></div><span class="check-label"><strong>Assurance voyage</strong> <em>Attestation imprimée</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l5')"><div class="check-box"></div><span class="check-label"><strong>Téléphone + chargeur</strong></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>👟 Chaussures</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l6')"><div class="check-box"></div><span class="check-label"><strong>Chaussures confortables de marche</strong> <em>Pour les journées ville (Tokyo, Kyoto, Kanazawa)</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l7')"><div class="check-box"></div><span class="check-label"><strong>Chaussures de running / trail</strong> <em>Indispensable pour Kamikochi, cascades Azumi, Fushimi Inari</em></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l8')"><div class="check-box"></div><span class="check-label"><strong>Tongs ou sandales légères</strong> <em>Pour les onsen, le glamping Fuji, les ryokans</em></span><span class="check-tag ct-onsen">Onsen</span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>👗 Vêtements</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l9')"><div class="check-box"></div><span class="check-label"><strong>Tenues décontractées × 4–5</strong> <em>Léger, mai = 18–24°C en ville</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l10')"><div class="check-box"></div><span class="check-label"><strong>Couche chaude / polaire</strong> <em>Kamikochi = 9°C même en mai · Cascades Azumi</em></span><span class="check-tag ct-hike">Alpes</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l11')"><div class="check-box"></div><span class="check-label"><strong>Veste imperméable légère</strong> <em>Pluie possible en mai · Camping Fuji le soir</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l12')"><div class="check-box"></div><span class="check-label"><strong>Tenue de running</strong> <em>Pour les matins à Kamikochi ou autour du lac Kawaguchiko</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l13')"><div class="check-box"></div><span class="check-label"><strong>Maillot de bain</strong> <em>Pour les rotenburo (onsen plein air) et glamping Fuji</em></span><span class="check-tag ct-onsen">Onsen</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l14')"><div class="check-box"></div><span class="check-label"><strong>Sous-vêtements × 5–6</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l15')"><div class="check-box"></div><span class="check-label"><strong>Chaussettes × 5 (dont 2 de rando)</strong></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l16')"><div class="check-box"></div><span class="check-label"><strong>1 tenue habillée / soirée</strong> <em>Pour Kanazawa, Kyoto, le ryokan de Kawaguchiko</em></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>💄 Beauté & Hygiène</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l17')"><div class="check-box"></div><span class="check-label"><strong>Trousse de maquillage</strong> <em>Format voyage · Les grandes marques sont disponibles au Japon si oubli</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l18')"><div class="check-box"></div><span class="check-label"><strong>Dyson Airwrap / sèche-cheveux</strong> <em>Adaptateur universel indispensable — le Japon est en 100V/60Hz (différent de la France 220V)</em></span><span class="check-tag ct-important">Adaptateur !</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l19')"><div class="check-box"></div><span class="check-label"><strong>Crème solaire SPF 50</strong> <em>Indispensable — soleil fort en mai même couvert</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l20')"><div class="check-box"></div><span class="check-label"><strong>Produits de soin format 100ml</strong> <em>Pour passer en cabine sans bagage soute si possible</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l21')"><div class="check-box"></div><span class="check-label"><strong>Démaquillant / nettoyant</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l22')"><div class="check-box"></div><span class="check-label"><strong>Brosse à dents + dentifrice</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l23')"><div class="check-box"></div><span class="check-label"><strong>Déodorant</strong> <em>Difficile à trouver au format occidental au Japon</em></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>🕶 Accessoires</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l24')"><div class="check-box"></div><span class="check-label"><strong>Lunettes de soleil</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l25')"><div class="check-box"></div><span class="check-label"><strong>Sac à dos de randonnée léger (20–25L)</strong> <em>Pour Kamikochi, cascades Azumi, Fushimi Inari</em></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l26')"><div class="check-box"></div><span class="check-label"><strong>Tote bag / sac shopping léger</strong> <em>Pour Shimokitazawa, Harajuku — les achats vintage !</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l27')"><div class="check-box"></div><span class="check-label"><strong>Parapluie pliant compact</strong> <em>Mai = pluie possible · On en trouve au Japon à 800¥ si oublié</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l28')"><div class="check-box"></div><span class="check-label"><strong>Power bank</strong> <em>Journées longues, GPS en continu</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l29')"><div class="check-box"></div><span class="check-label"><strong>Adaptateur prise japonaise</strong> <em>Prises plates type A — même forme qu'aux USA</em></span><span class="check-tag ct-important">Important</span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat" style="padding-bottom:0.8rem">
+        <h4>💊 Santé</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'l30')"><div class="check-box"></div><span class="check-label"><strong>Médicaments personnels</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l31')"><div class="check-box"></div><span class="check-label"><strong>Anti-douleur / ibuprofène</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l32')"><div class="check-box"></div><span class="check-label"><strong>Anti-moustiques naturel</strong> <em>Mai en montagne</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'l33')"><div class="check-box"></div><span class="check-label"><strong>Pansements / petite pharmacie</strong></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-col-footer">
+        <span class="progress-text" id="progress-leona">0 / 33</span>
+        <div class="progress-bar-wrap"><div class="progress-bar" id="bar-leona" style="width:0%"></div></div>
+        <button class="reset-btn" onclick="resetCol('leona',33)">Réinitialiser</button>
+      </div>
+    </div>
+
+    <!-- BENJAMIN -->
+    <div class="bagage-col" id="col-benjamin">
+      <div class="bagage-col-header">
+        <span class="bc-icon">🎒</span>
+        <div>
+          <h3>Benjamin</h3>
+          <div class="bc-sub">1 sac cabine + 1 sac à dos de randonnée</div>
+        </div>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>📋 Documents & Essentiel</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b1')"><div class="check-box"></div><span class="check-label"><strong>Passeport</strong> <em>Valide 6 mois après le 23 mai</em></span><span class="check-tag ct-important">Urgent</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b2')"><div class="check-box"></div><span class="check-label"><strong>Permis de conduire français</strong> <em>+ traduction JAF (assistmejapan.com) — il conduit aussi ?</em></span><span class="check-tag ct-important">Urgent</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b3')"><div class="check-box"></div><span class="check-label"><strong>Carte bancaire</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b4')"><div class="check-box"></div><span class="check-label"><strong>Assurance voyage</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b5')"><div class="check-box"></div><span class="check-label"><strong>Téléphone + chargeur</strong></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>👁 Santé visuelle</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b6')"><div class="check-box"></div><span class="check-label"><strong>Lentilles de contact</strong> <em>Stock pour 21 jours + quelques jours de marge</em></span><span class="check-tag ct-important">Ne pas oublier</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b7')"><div class="check-box"></div><span class="check-label"><strong>Solution nettoyante lentilles</strong> <em>Format 100ml pour cabine · Prévoir plusieurs flacons</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b8')"><div class="check-box"></div><span class="check-label"><strong>Étui + paires de secours</strong> <em>Au moins 2 paires supplémentaires</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b9')"><div class="check-box"></div><span class="check-label"><strong>Lunettes de vue (paire de secours)</strong> <em>Si problème avec les lentilles en rando</em></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>👟 Chaussures</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b10')"><div class="check-box"></div><span class="check-label"><strong>Chaussures confortables de marche</strong> <em>Pour les journées ville</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b11')"><div class="check-box"></div><span class="check-label"><strong>Chaussures de running / trail</strong> <em>Kamikochi, cascades, Fushimi Inari — terrain varié</em></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b12')"><div class="check-box"></div><span class="check-label"><strong>Tongs / sandales légères</strong> <em>Onsen, glamping Fuji, ryokans</em></span><span class="check-tag ct-onsen">Onsen</span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>👕 Vêtements</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b13')"><div class="check-box"></div><span class="check-label"><strong>T-shirts × 4–5</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b14')"><div class="check-box"></div><span class="check-label"><strong>Couche chaude / polaire</strong> <em>Kamikochi ~9°C · Nuits en montagne road trip</em></span><span class="check-tag ct-hike">Alpes</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b15')"><div class="check-box"></div><span class="check-label"><strong>Veste imperméable légère</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b16')"><div class="check-box"></div><span class="check-label"><strong>Tenue de running</strong> <em>Matins à Kamikochi ou lac Kawaguchiko</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b17')"><div class="check-box"></div><span class="check-label"><strong>Pantalon / jean confortable × 2</strong> <em>Note : les tailles japonaises sont plus petites — prévoir ses jeans de France</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b18')"><div class="check-box"></div><span class="check-label"><strong>Maillot de bain</strong> <em>Onsen plein air, glamping Fuji</em></span><span class="check-tag ct-onsen">Onsen</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b19')"><div class="check-box"></div><span class="check-label"><strong>Sous-vêtements × 5–6</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b20')"><div class="check-box"></div><span class="check-label"><strong>Chaussettes × 5 (dont 2 de rando)</strong></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b21')"><div class="check-box"></div><span class="check-label"><strong>1 tenue habillée / soirée</strong> <em>Dîner kaiseki, Kanazawa, Kyoto</em></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>🕶 Accessoires</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b22')"><div class="check-box"></div><span class="check-label"><strong>Lunettes de soleil</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b23')"><div class="check-box"></div><span class="check-label"><strong>Sac à dos de randonnée (20–25L)</strong> <em>Kamikochi, cascades Azumi, Fushimi Inari</em></span><span class="check-tag ct-hike">Rando</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b24')"><div class="check-box"></div><span class="check-label"><strong>Power bank</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b25')"><div class="check-box"></div><span class="check-label"><strong>Adaptateur prise japonaise (type A)</strong></span><span class="check-tag ct-important">Important</span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b26')"><div class="check-box"></div><span class="check-label"><strong>Parapluie pliant compact</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b27')"><div class="check-box"></div><span class="check-label"><strong>Écouteurs / casque</strong> <em>Vols + road trip</em></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat">
+        <h4>🧴 Hygiène</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b28')"><div class="check-box"></div><span class="check-label"><strong>Brosse à dents + dentifrice</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b29')"><div class="check-box"></div><span class="check-label"><strong>Déodorant</strong> <em>Difficile à trouver au format occidental au Japon</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b30')"><div class="check-box"></div><span class="check-label"><strong>Crème solaire SPF 50</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b31')"><div class="check-box"></div><span class="check-label"><strong>Rasoir / soin visage</strong></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-cat" style="padding-bottom:0.8rem">
+        <h4>💊 Santé</h4>
+        <ul class="check-list">
+          <li class="check-item" onclick="toggleCheck(this,'b32')"><div class="check-box"></div><span class="check-label"><strong>Médicaments personnels</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b33')"><div class="check-box"></div><span class="check-label"><strong>Anti-douleur / ibuprofène</strong></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b34')"><div class="check-box"></div><span class="check-label"><strong>Anti-moustiques</strong> <em>Mai en forêt alpine</em></span></li>
+          <li class="check-item" onclick="toggleCheck(this,'b35')"><div class="check-box"></div><span class="check-label"><strong>Pansements / petite pharmacie</strong></span></li>
+        </ul>
+      </div>
+
+      <div class="bagage-col-footer">
+        <span class="progress-text" id="progress-benjamin">0 / 35</span>
+        <div class="progress-bar-wrap"><div class="progress-bar" id="bar-benjamin" style="width:0%"></div></div>
+        <button class="reset-btn" onclick="resetCol('benjamin',35)">Réinitialiser</button>
+      </div>
+    </div>
+
+  </div><!-- end grid -->
+
+  <div class="bagages-tips">
+    ⚡ <strong>Dyson Airwrap au Japon :</strong> le Japon fonctionne en 100V/60Hz (vs 220V en France). Vérifier que votre Dyson est compatible dual voltage (marqué "100–240V" sous l'appareil). Si oui : il suffit d'un adaptateur de prise type A (plat, comme aux USA). Si non : ne pas le brancher sans transformateur — risque de casse.<br><br>
+    🧳 <strong>Conseil valises :</strong> certains hôtels du road trip (Guesthouse Tomoshibi, HaNaMi Notojima) sont de petites structures — préférer un sac souple à une valise rigide pour les charger dans la voiture. Le service <strong>Takuhaibin</strong> permet d'envoyer une valise de ville en ville (depuis un konbini, ~1 500–2 000¥) si vous voulez voyager léger pendant le road trip.
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="fk">日本</div>
+  <p>Guide de voyage Japon · Mai 2025 · Bon voyage ! 良い旅を !</p>
+  <p style="margin-top:0.4rem;font-size:0.7rem">Tous les prix sont indicatifs · Vérifier les horaires avant chaque départ · v2.0</p>
+</footer>
+
+<script>
+function toggleDay(card) { card.classList.toggle('open'); }
+function toggleTl(card) { card.classList.toggle('open'); }
+
+// Nav active on scroll
+const sections = document.querySelectorAll('section[id]');
+const tabs = document.querySelectorAll('.nav-tab');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) current = s.id; });
+  tabs.forEach(t => {
+    t.classList.remove('active');
+    if (t.getAttribute('href') === '#' + current) t.classList.add('active');
+  });
+}, { passive: true });
+
+// Smooth scroll
+document.querySelectorAll('.nav-tab, .nav-logo').forEach(t => {
+  t.addEventListener('click', e => {
+    const href = t.getAttribute('href');
+    if (href && href.startsWith('#')) {
+      e.preventDefault();
+      const el = document.querySelector(href);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+// Open first card of each section by default
+document.querySelectorAll('.city-section').forEach(s => {
+  const first = s.querySelector('.day-card');
+  if (first && !first.classList.contains('open')) first.classList.add('open');
+});
+
+
+// ===== BAGAGES CHECKLIST =====
+function toggleCheck(item, key) {
+  item.classList.toggle('checked');
+  localStorage.setItem('chk_' + key, item.classList.contains('checked') ? '1' : '0');
+  updateProgress();
+}
+
+function updateProgress() {
+  ['leona','benjamin'].forEach(person => {
+    const prefix = person === 'leona' ? 'l' : 'b';
+    const total = person === 'leona' ? 33 : 35;
+    let done = 0;
+    for (let i = 1; i <= total; i++) {
+      if (localStorage.getItem('chk_' + prefix + i) === '1') done++;
+    }
+    const el = document.getElementById('progress-' + person);
+    const bar = document.getElementById('bar-' + person);
+    if (el) el.textContent = done + ' / ' + total;
+    if (bar) bar.style.width = Math.round(done/total*100) + '%';
+  });
+}
+
+function resetCol(person, total) {
+  if (!confirm('Réinitialiser toute la liste de ' + (person === 'leona' ? 'Léona' : 'Benjamin') + ' ?')) return;
+  const prefix = person === 'leona' ? 'l' : 'b';
+  for (let i = 1; i <= total; i++) {
+    localStorage.removeItem('chk_' + prefix + i);
+  }
+  document.querySelectorAll('#col-' + person + ' .check-item').forEach(el => el.classList.remove('checked'));
+  updateProgress();
+}
+
+// Restore state on load
+document.addEventListener('DOMContentLoaded', () => {
+  ['l','b'].forEach(prefix => {
+    const total = prefix === 'l' ? 33 : 35;
+    for (let i = 1; i <= total; i++) {
+      const key = prefix + i;
+      if (localStorage.getItem('chk_' + key) === '1') {
+        // find item by onclick attribute
+        document.querySelectorAll('.check-item').forEach(item => {
+          if (item.getAttribute('onclick') && item.getAttribute('onclick').includes("'" + key + "'")) {
+            item.classList.add('checked');
+          }
+        });
+      }
+    }
+  });
+  updateProgress();
+});
+
+</script>
+</body>
+</html>
